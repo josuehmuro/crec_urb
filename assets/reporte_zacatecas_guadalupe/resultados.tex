@@ -1,0 +1,264 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage[letterpaper,margin=2.8cm]{geometry}
+\usepackage{amsmath,booktabs,graphicx,longtable,hyperref}
+\title{\textsc{Resumen de resultados\\ Predicción de crecimiento urbano}}
+\author{Josue Hazael Muro Díaz}
+\date{29 de diciembre de 2026}
+\begin{document}
+\maketitle
+
+\section{Introducción}
+El presente proyecto estudia dónde crecerán las ciudades de México, a partir de \texttt{zacatecas\_guadalupe}. La idea del problema es la siguiente: dada la información de un año $t$, ¿un píxel de 30\,m $\times$ 30\,m que no está construido lo estará en $t+10$? En caso afirmativo, la variable a predecir (\texttt{crece}) es 1; en caso contrario, es 0. Este fue el conjunto de variables:
+
+\begin{itemize}
+\item \textbf{Topografía}
+\begin{itemize}
+\item Elevación del terreno (\texttt{elevacion})
+\item Pendiente del terreno (\texttt{pendiente})
+\item Dirección de la pendiente (-1 = plano) (\texttt{orientacion})
+\end{itemize}
+\item \textbf{Uso de suelo}
+\begin{itemize}
+\item Clase de uso de suelo (\texttt{uso\_suelo})
+\item Distancia a áreas construidas (\texttt{dist\_construido})
+\item Distancia a calles y carreteras (\texttt{dist\_vias})
+\item Distancia a vías férreas (\texttt{dist\_ferrocarril})
+\item Distancia al centro de la ciudad más cercana (\texttt{dist\_centro})
+\end{itemize}
+\item \textbf{Ambientales}
+\begin{itemize}
+\item Distancia a áreas verdes y plazas (\texttt{dist\_area\_verde})
+\end{itemize}
+\item \textbf{Socioeconómicas}
+\begin{itemize}
+\item Población por celda (\texttt{dens\_pob})
+\item Población ocupada por celda (\texttt{dens\_ocupada})
+\item Hogares con jefatura femenina por celda (\texttt{dens\_hog\_jefa})
+\item Hogares con jefatura masculina por celda (\texttt{dens\_hog\_jefe})
+\item Viviendas habitadas por celda (\texttt{dens\_viviendas})
+\end{itemize}
+\item \textbf{Culturales}
+\begin{itemize}
+\item Distancia a templos (\texttt{dist\_templo})
+\item Distancia a cementerios (\texttt{dist\_cementerio})
+\item Distancia a escuelas (\texttt{dist\_escuela})
+\item Población con alguna religión por celda (\texttt{dens\_relig})
+\end{itemize}
+\item \textbf{Vecindario}
+\begin{itemize}
+\item Proporción construida de los 8 píxeles vecinos (\texttt{frac\_vecinos})
+\end{itemize}
+\end{itemize}
+Se usaron dos conjuntos de variables. La diferencia entre ellos es el tratamiento de las densidades:
+
+\begin{enumerate}
+\item \texttt{articulo}: las 19 variables de la lista anterior.
+\item \texttt{ampliado}: además, las densidades del AGEB habitado más cercano (25 variables), pues casi todos los píxeles sin construir están fuera de los AGEB y su densidad es cero.
+\end{enumerate}
+El ingreso no se incluyó: no existe una medida comparable entre 2000, 2010 y 2020.
+
+\subsection{Base de datos}
+La base tiene 1\,606\,834 registros, uno por píxel sin construir y periodo (tabla \ref{tab:periodos}). Se construyó con 14 archivos originales (1.1\,GB); la dirección, fecha y suma SHA-256 de cada uno están en \texttt{config/raw\_manifest.csv}. Un píxel se considera construido si lo indica el satélite (GLC\_FCS30D) o si está dentro de una manzana del INEGI.
+
+\begin{table}[htbp]\centering\small
+\caption{Tamaño de la base por periodo. Sin fecha: píxeles excluidos por no saberse cuándo se construyeron.}\label{tab:periodos}
+\begin{tabular}{lcccc}
+\toprule
+Periodo & Registros & Crecen & \% que crece & Sin fecha \\
+\midrule
+2000-2010 & 427\,248 & 25\,079 & 5.87 & 917 \\
+2010-2020 & 402\,169 & 12\,293 & 3.06 & 0 \\
+2020-2030 & 389\,876 & -- & -- & 0 \\
+2025-2035 & 387\,541 & -- & -- & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Fuentes de información.}\label{tab:fuentes}
+\begin{tabular}{p{8.2cm}p{3.2cm}cc}
+\toprule
+Fuente & Origen & Archivos & MB \\
+\midrule
+CONAPO, marginación urbana por AGEB 2000-2010 & CONAPO & 1 & 25 \\
+Cartografía Censal Urbana 2000 (manzanas, vías y servicios en DXF) & INEGI & 1 & 6 \\
+Censo 2000, principales resultados por localidad (ITER) & INEGI & 1 & 18 \\
+Censo 2010, principales resultados por localidad (ITER) & INEGI & 1 & 24 \\
+Censo 2010, resultados por AGEB y manzana urbana & INEGI & 1 & 3 \\
+Censo 2020, principales resultados por localidad (ITER) & INEGI & 1 & 37 \\
+Censo 2020, resultados por AGEB y manzana urbana & INEGI & 1 & 4 \\
+Continuo de Elevaciones Mexicano 4.0, 15 m & INEGI & 1 & 285 \\
+Encuesta Intercensal 2025, localidades de 50 000 y más habitantes & INEGI & 1 & 0 \\
+GLC\_FCS30D, cobertura del suelo 30 m, 2000-2022 & Liu et al. (Zenodo 8239305) & 1 & 511 \\
+Marco Geoestadístico 2000 (AGEB urbanas) & INEGI & 1 & 37 \\
+Marco Geoestadístico, Censo 2020 & INEGI & 1 & 74 \\
+Marco Geoestadístico, Encuesta Intercensal 2025 & INEGI & 1 & 72 \\
+SCINCE 2010 (AGEB, ejes viales y servicios) & INEGI & 1 & 22 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Resultados}
+El ajuste de hiperparámetros se llevó a cabo solo con el periodo 2000--2010, separando bloques de 3\,km para que píxeles vecinos no estuvieran a la vez en entrenamiento y evaluación. El periodo 2010--2020 se usó una sola vez, para las métricas finales.
+
+El conjunto de datos es altamente desbalanceado (12\,293 positivos contra 389\,876 negativos en 2010--2020), de ahí que la métrica de mayor relevancia sea PR-AUC. Una predicción aleatoria tendría un valor de 0.031; el PR-AUC del mejor modelo, XGBoost (\texttt{ampliado}), fue 10.8 veces mejor que aleatoria.
+
+\begin{table}[htbp]\centering\small
+\caption{Resultados en 2010--2020. $k$ es el número de píxeles que crecieron.}\label{tab:modelos}
+\begin{tabular}{lccccc}
+\toprule
+Modelo & PR-AUC & Acierto@k & F1 & Figura de mérito & Exactitud \\
+\midrule
+XGBoost (\texttt{ampliado}) & 0.3311 & 0.3574 & 0.3579 & 0.2179 & 0.9213 \\
+XGBoost (\texttt{articulo}) & 0.3223 & 0.3375 & 0.3413 & 0.2058 & 0.9072 \\
+Red neuronal (\texttt{ampliado}) & 0.2578 & 0.3003 & 0.3189 & 0.1897 & 0.9426 \\
+Red neuronal (\texttt{articulo}) & 0.2505 & 0.2944 & 0.3086 & 0.1825 & 0.9210 \\
+Solo distancia a lo construido & 0.2292 & 0.3045 & 0.3148 & 0.1868 & 0.9140 \\
+U-Net (\texttt{ampliado}) & 0.2222 & 0.2817 & 0.3184 & 0.1894 & 0.9265 \\
+SVM (\texttt{ampliado}) & 0.2016 & 0.2730 & 0.2616 & 0.1505 & 0.8936 \\
+U-Net (\texttt{articulo}) & 0.1975 & 0.2570 & 0.2530 & 0.1448 & 0.8872 \\
+SVM (\texttt{articulo}) & 0.1523 & 0.1960 & 0.2202 & 0.1237 & 0.8971 \\
+Sin cambio & 0.0306 & -- & 0.0000 & 0.0000 & 0.9694 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Se destaca la comparación con la regla más simple, que ordena los píxeles solo por su distancia a lo construido (figura \ref{fig:mejora}). Superan claramente a esa regla: XGBoost (\texttt{ampliado}), XGBoost (\texttt{articulo}).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{mejora.png}
+\caption{Mejora en PR-AUC frente a usar solo la distancia, con intervalos del 95\%.}\label{fig:mejora}
+\end{figure}
+
+Agregar las densidades del AGEB más cercano mejoró de forma medible a: SVM.
+
+\begin{table}[htbp]\centering\small
+\caption{Hiperparámetros óptimos encontrados para XGBoost.}\label{tab:xgboost}
+\begin{tabular}{lcc}
+\toprule
+Hiperparámetro & \texttt{ampliado} & \texttt{articulo} \\
+\midrule
+\texttt{colsample\_bytree} & 0.4369 & 0.6343 \\
+\texttt{gamma} & 3.773 & 1.666 \\
+\texttt{learning\_rate} & 0.01641 & 0.01808 \\
+\texttt{max\_depth} & 7 & 8 \\
+\texttt{min\_child\_weight} & 1.149 & 5.633 \\
+\texttt{n\_estimators} & 400 & 500 \\
+\texttt{reg\_lambda} & 0.1892 & 10.97 \\
+\texttt{subsample} & 0.5634 & 0.8242 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Hiperparámetros óptimos encontrados para Red neuronal.}\label{tab:red}
+\begin{tabular}{lcc}
+\toprule
+Hiperparámetro & \texttt{ampliado} & \texttt{articulo} \\
+\midrule
+\texttt{dropout} & 0.1729 & 0.1295 \\
+\texttt{epocas} & 18 & 18 \\
+\texttt{lr} & 0.001744 & 0.0004877 \\
+\texttt{nodos} & 160--112 & 192--240 \\
+\texttt{peso\_positivos} & 1.534 & 6.681 \\
+\texttt{weight\_decay} & 1.065e-06 & 2.901e-05 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Hiperparámetros óptimos encontrados para U-Net.}\label{tab:unet}
+\begin{tabular}{lcc}
+\toprule
+Hiperparámetro & \texttt{ampliado} & \texttt{articulo} \\
+\midrule
+\texttt{dropout} & 0.2529 & 0.2529 \\
+\texttt{filtros} & 64 & 64 \\
+\texttt{lr} & 0.007176 & 0.007176 \\
+\texttt{pasos} & 900 & 900 \\
+\texttt{peso\_positivos} & 1.675 & 1.675 \\
+\texttt{profundidad} & 2 & 2 \\
+\texttt{recorte} & 256 & 256 \\
+\texttt{weight\_decay} & 0.0005359 & 0.0005359 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Hiperparámetros óptimos encontrados para SVM.}\label{tab:svm}
+\begin{tabular}{lcc}
+\toprule
+Hiperparámetro & \texttt{ampliado} & \texttt{articulo} \\
+\midrule
+\texttt{C} & 0.1074 & 6.021 \\
+\texttt{kernel} & \texttt{degree}=2, \texttt{gamma}=0.2676, \texttt{kernel}=\texttt{poly} & \texttt{degree}=3, \texttt{gamma}=0.04218, \texttt{kernel}=\texttt{poly} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Evaluando el mejor modelo}
+Previo a analizar el modelo, se presenta un mapa de calor de la correlación de las variables (figura \ref{fig:correlacion}).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{correlacion.png}
+\caption{Mapa de calor por correlación entre variables, 2010.}\label{fig:correlacion}
+\end{figure}
+
+Con el umbral elegido en 2000--2010, el modelo marca 37\,016 píxeles como crecimiento, 3.0 veces los 12\,293 que crecieron en realidad (figura \ref{fig:curva_pr}).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.7\textwidth]{curva_pr.png}
+\caption{Curva Precision-Recall del mejor modelo.}\label{fig:curva_pr}
+\end{figure}
+
+\begin{table}[htbp]\centering\small
+\caption{Resultados por área en 2010--2020.}\label{tab:areas}
+\begin{tabular}{lccc}
+\toprule
+Área & \% que creció & PR-AUC del modelo & PR-AUC de la distancia \\
+\midrule
+\texttt{zacatecas\_guadalupe} & 3.1 & 0.331 & 0.229 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Por último, se presentan los mayores valores absolutos de las SHapley Additive exPlanations (SHAP) de XGBoost (\texttt{ampliado}). Las variables con mayor importancia fueron \texttt{dist\_construido}, \texttt{dist\_vias}, \texttt{elevacion}, \texttt{dist\_centro}, \texttt{dist\_escuela}.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.75\textwidth]{shap.png}
+\caption{Top 15 de variables según su valor SHAP.}\label{fig:shap}
+\end{figure}
+
+\section{Predicciones}
+Se hicieron dos predicciones con el mejor modelo, entrenado de nuevo con ambos periodos: a 2030, con información de 2020 únicamente, y a 2035, con información de 2025 imputada. La imputación multiplica el valor de cada AGEB en 2020 por el cambio de su localidad entre el Censo 2020 y la Encuesta Intercensal 2025. El modelo decide dónde se crece; cuánto se crece es un supuesto: cada área repite su crecimiento de 2010--2020.
+
+\begin{table}[htbp]\centering\small
+\caption{Superficie construida y crecimiento predicho (km$^2$), 20 localidades con mayor crecimiento.}\label{tab:futuro}
+\begin{tabular}{llcccc}
+\toprule
+Localidad & Entidad & 2020 & Nuevos a 2030 & 2025 & Nuevos a 2035 \\
+\midrule
+Guadalupe & Zacatecas & 33.9 & 6.4 & 35.0 & 6.3 \\
+Zacatecas & Zacatecas & 33.6 & 4.7 & 34.6 & 4.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\textwidth]{mapa_2030.png}
+\caption{Crecimiento predicho a 2030 en \texttt{zacatecas\_guadalupe}.}\label{fig:mapa_2030}
+\end{figure}
+
+\section{Advertencias}
+\begin{itemize}
+\item Los mapas son un escenario, no un pronóstico de cuánto crecerá cada ciudad: la cantidad es un supuesto.
+\item La información de 2025 es una imputación. La Encuesta Intercensal tiene error de muestreo y no distingue AGEB, por lo que las diferencias dentro de cada ciudad provienen de 2020.
+\item En 2000, la población ocupada, la jefatura, las viviendas y la religión solo existen por localidad; se repartieron entre los AGEB según su población.
+\item Las carreteras y vías férreas de 2000 se conservan en los años posteriores, pues las ediciones recientes casi no las incluyen fuera de las ciudades. Las construidas después pueden faltar.
+\item Un píxel construido no vuelve a ser no construido; la pérdida de superficie urbana no se mide.
+\item La exactitud es engañosa en este problema: suponer que nada cambia ya obtiene 96.9\%.
+\end{itemize}
+\end{document}

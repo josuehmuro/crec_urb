@@ -1,0 +1,20 @@
+name: crec_urb
+services:
+  site:
+    build:
+      context: ..
+      dockerfile: deployment/site.dockerfile
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+  pipeline:
+    build:
+      context: ..
+      dockerfile: deployment/pipeline.dockerfile
+    profiles: [pipeline]
+    volumes:
+      - ../data:/app/data
+      - ../config:/app/config
+      - ../models:/app/models
+      - ../assets:/app/assets
+      - ../frontend/mapas:/app/frontend/mapas

@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+/data/
+assets/*.pdf
+/models/**/*.joblib
+/models/**/*.pkl
+/models/**/*.pt
+/models/**/modelo.json
+.claude/
+*.log
+.env
+# Trial runs and copies of the first national run
+/models/demo/
+/models/varias/
+/models/*_1/
+/assets/reporte_varias/
+/assets/*_1/

@@ -1,0 +1,35 @@
+{
+  "modelo": "xgboost",
+  "variables": "ampliado",
+  "areas": [
+    "zacatecas_guadalupe"
+  ],
+  "combinaciones_probadas": 50,
+  "dispositivo": "cuda",
+  "ajuste_2000_2010": {
+    "pr_auc": 0.5529729641838713,
+    "roc_auc": 0.9410944117752221,
+    "acierto_k": 0.5154521610217813,
+    "precision": 0.46319327731092436,
+    "recall": 0.6285779450336413,
+    "f1": 0.5333591368716435,
+    "figura_merito": 0.36366035495150756,
+    "exactitud": 0.9357,
+    "umbral": 0.17389622330665588,
+    "crecen_reales": 8769,
+    "crecen_predichos": 11900
+  },
+  "validacion_2010_2020": {
+    "pr_auc": 0.33110121145161464,
+    "roc_auc": 0.9357898705005934,
+    "acierto_k": 0.35743919303668753,
+    "precision": 0.23835638642749082,
+    "recall": 0.7177255348572358,
+    "f1": 0.3578657040296903,
+    "figura_merito": 0.21792718470582423,
+    "exactitud": 0.9212694165885486,
+    "umbral": 0.17389622330665588,
+    "crecen_reales": 12293,
+    "crecen_predichos": 37016
+  }
+}

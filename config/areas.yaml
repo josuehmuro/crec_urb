@@ -1,0 +1,561 @@
+# Written by pipelines/build_areas.py. Keys: INEGI localities whose 5 km margins overlap.
+valle_de_mexico:
+  states:
+  - "09"
+  - "15"
+  localities:
+  - "090070001"
+  - "150330001"
+  - "090050001"
+  - "150580001"
+  - "150570001"
+  - "090100001"
+  - "150310001"
+  - "151040001"
+  - "090030001"
+  - "090120001"
+  - "090150001"
+  - "150130001"
+  - "151210001"
+  - "090170001"
+  - "090140001"
+  - "090020001"
+  - "090130001"
+  - "090160001"
+  - "090060001"
+  - "150810019"
+  - "151220001"
+  - "150390001"
+  - "090110001"
+  - "150600001"
+  - "150200001"
+  - "090080001"
+  - "151090003"
+  - "150290001"
+  - "090040001"
+  - "150250001"
+  - "151090025"
+  - "150370071"
+  - "150020015"
+  - "150240001"
+  glc_tiles: {W100N20: W95-W100}
+monterrey:
+  states:
+  - "19"
+  localities:
+  - "190390001"
+  - "190260001"
+  - "190060001"
+  - "190210001"
+  - "190460001"
+  - "190310001"
+  - "190480001"
+  - "190180001"
+  - "190190001"
+  glc_tiles: {W105N30: W105-W110, W100N30: W95-W100}
+guadalajara:
+  states:
+  - "14"
+  localities:
+  - "140390001"
+  - "141200001"
+  - "140980001"
+  - "141010001"
+  - "140970822"
+  glc_tiles: {W105N25: W105-W110}
+tijuana:
+  states:
+  - "02"
+  localities:
+  - "020040001"
+  - "020050001"
+  glc_tiles: {W120N35: W115-W120}
+puebla:
+  states:
+  - "21"
+  - "29"
+  localities:
+  - "211140001"
+  - "211400001"
+  glc_tiles: {W100N20: W95-W100}
+leon:
+  states:
+  - "11"
+  - "14"
+  localities:
+  - "110200001"
+  glc_tiles: {W105N25: W105-W110}
+ciudad_juarez:
+  states:
+  - "08"
+  localities:
+  - "080370001"
+  glc_tiles: {W110N35: W105-W110}
+san_luis_potosi:
+  states:
+  - "24"
+  localities:
+  - "240280001"
+  - "240350001"
+  glc_tiles: {W105N25: W105-W110}
+merida:
+  states:
+  - "31"
+  localities:
+  - "310500001"
+  - "310410001"
+  glc_tiles: {W90N25: W85-W90}
+la_laguna:
+  states:
+  - "05"
+  - "10"
+  localities:
+  - "050350001"
+  - "100070001"
+  glc_tiles: {W105N30: W105-W110}
+saltillo:
+  states:
+  - "05"
+  localities:
+  - "050300001"
+  - "050270001"
+  glc_tiles: {W105N30: W105-W110}
+chihuahua:
+  states:
+  - "08"
+  localities:
+  - "080190001"
+  glc_tiles: {W110N30: W105-W110}
+queretaro:
+  states:
+  - "11"
+  - "22"
+  localities:
+  - "220140001"
+  - "220060001"
+  glc_tiles: {W105N25: W105-W110}
+cancun:
+  states:
+  - "23"
+  localities:
+  - "230050001"
+  glc_tiles: {W90N25: W85-W90}
+aguascalientes:
+  states:
+  - "01"
+  localities:
+  - "010010001"
+  glc_tiles: {W105N25: W105-W110}
+hermosillo:
+  states:
+  - "26"
+  localities:
+  - "260300001"
+  glc_tiles: {W115N30: W115-W120}
+mexicali:
+  states:
+  - "02"
+  localities:
+  - "020020001"
+  glc_tiles: {W120N35: W115-W120}
+culiacan:
+  states:
+  - "25"
+  localities:
+  - "250060001"
+  glc_tiles: {W110N25: W105-W110}
+reynosa:
+  states:
+  - "28"
+  localities:
+  - "280320001"
+  - "280330001"
+  glc_tiles: {W100N30: W95-W100}
+morelia:
+  states:
+  - "16"
+  localities:
+  - "160530001"
+  glc_tiles: {W105N20: W105-W110}
+tampico:
+  states:
+  - "28"
+  - "30"
+  localities:
+  - "280380001"
+  - "280090001"
+  - "280030122"
+  glc_tiles: {W100N25: W95-W100}
+acapulco:
+  states:
+  - "12"
+  localities:
+  - "120010001"
+  glc_tiles: {W105N20: W105-W110, W100N20: W95-W100}
+cuernavaca:
+  states:
+  - "15"
+  - "17"
+  localities:
+  - "170070001"
+  - "170110001"
+  - "170180001"
+  glc_tiles: {W100N20: W95-W100}
+durango:
+  states:
+  - "10"
+  localities:
+  - "100050001"
+  glc_tiles: {W105N25: W105-W110}
+irapuato:
+  states:
+  - "11"
+  localities:
+  - "110170001"
+  - "110270001"
+  glc_tiles: {W105N25: W105-W110}
+tuxtla_gutierrez:
+  states:
+  - "07"
+  localities:
+  - "071010001"
+  glc_tiles: {W95N20: W95-W100}
+veracruz:
+  states:
+  - "30"
+  localities:
+  - "301930001"
+  - "300280037"
+  glc_tiles: {W100N20: W95-W100}
+matamoros:
+  states:
+  - "28"
+  localities:
+  - "280220001"
+  glc_tiles: {W100N30: W95-W100}
+xalapa:
+  states:
+  - "30"
+  localities:
+  - "300870001"
+  glc_tiles: {W100N20: W95-W100}
+mazatlan:
+  states:
+  - "25"
+  localities:
+  - "250120001"
+  glc_tiles: {W110N25: W105-W110}
+nuevo_laredo:
+  states:
+  - "28"
+  localities:
+  - "280270001"
+  glc_tiles: {W100N30: W95-W100}
+celaya:
+  states:
+  - "11"
+  localities:
+  - "110070001"
+  glc_tiles: {W105N25: W105-W110}
+tepic:
+  states:
+  - "18"
+  localities:
+  - "180170001"
+  glc_tiles: {W105N25: W105-W110}
+villahermosa:
+  states:
+  - "27"
+  localities:
+  - "270040001"
+  glc_tiles: {W95N20: W95-W100}
+cabo_san_lucas:
+  states:
+  - "03"
+  localities:
+  - "030080054"
+  - "030080001"
+  glc_tiles: {W115N25: W115-W120, W110N25: W105-W110}
+ciudad_victoria:
+  states:
+  - "28"
+  localities:
+  - "280410001"
+  glc_tiles: {W100N25: W95-W100}
+ensenada:
+  states:
+  - "02"
+  localities:
+  - "020010001"
+  glc_tiles: {W120N35: W115-W120}
+ciudad_obregon:
+  states:
+  - "26"
+  localities:
+  - "260180001"
+  glc_tiles: {W115N30: W115-W120, W110N30: W105-W110}
+coatzacoalcos:
+  states:
+  - "30"
+  localities:
+  - "300390001"
+  - "301080001"
+  glc_tiles: {W95N20: W95-W100}
+zacatecas_guadalupe:
+  states:
+  - "32"
+  localities:
+  - "320170001"
+  - "320560001"
+  glc_tiles: {W105N25: W105-W110}
+playa_del_carmen:
+  states:
+  - "23"
+  localities:
+  - "230080001"
+  glc_tiles: {W90N25: W85-W90}
+uruapan:
+  states:
+  - "16"
+  localities:
+  - "161020001"
+  glc_tiles: {W105N20: W105-W110}
+los_mochis:
+  states:
+  - "25"
+  localities:
+  - "250010001"
+  glc_tiles: {W110N30: W105-W110}
+pachuca:
+  states:
+  - "13"
+  localities:
+  - "130480001"
+  glc_tiles: {W100N20: W95-W100, W100N25: W95-W100}
+colima:
+  states:
+  - "06"
+  localities:
+  - "060100001"
+  - "060020001"
+  glc_tiles: {W105N20: W105-W110}
+tehuacan:
+  states:
+  - "21"
+  localities:
+  - "211560001"
+  glc_tiles: {W100N20: W95-W100}
+nogales:
+  states:
+  - "26"
+  localities:
+  - "260430001"
+  glc_tiles: {W115N35: W115-W120}
+cordoba:
+  states:
+  - "30"
+  localities:
+  - "300440001"
+  - "301180001"
+  glc_tiles: {W100N20: W95-W100}
+oaxaca:
+  states:
+  - "20"
+  localities:
+  - "200670001"
+  glc_tiles: {W100N20: W95-W100}
+la_paz:
+  states:
+  - "03"
+  localities:
+  - "030030001"
+  glc_tiles: {W115N25: W115-W120}
+campeche:
+  states:
+  - "04"
+  localities:
+  - "040020001"
+  glc_tiles: {W95N20: W95-W100}
+monclova:
+  states:
+  - "05"
+  localities:
+  - "050180001"
+  glc_tiles: {W105N30: W105-W110}
+chilpancingo:
+  states:
+  - "12"
+  localities:
+  - "120290001"
+  glc_tiles: {W100N20: W95-W100}
+puerto_vallarta:
+  states:
+  - "14"
+  - "18"
+  localities:
+  - "140670001"
+  glc_tiles: {W110N25: W105-W110}
+toluca:
+  states:
+  - "15"
+  localities:
+  - "151060001"
+  glc_tiles: {W100N20: W95-W100}
+tapachula:
+  states:
+  - "07"
+  localities:
+  - "070890001"
+  glc_tiles: {W95N15: W95-W100, W95N20: W95-W100}
+ciudad_del_carmen:
+  states:
+  - "04"
+  localities:
+  - "040030001"
+  glc_tiles: {W95N20: W95-W100}
+san_cristobal_de_las_casas:
+  states:
+  - "07"
+  localities:
+  - "070780001"
+  glc_tiles: {W95N20: W95-W100}
+poza_rica:
+  states:
+  - "30"
+  localities:
+  - "301310001"
+  glc_tiles: {W100N25: W95-W100}
+san_juan_del_rio:
+  states:
+  - "22"
+  localities:
+  - "220160001"
+  glc_tiles: {W105N25: W105-W110, W100N25: W95-W100}
+san_luis_rio_colorado:
+  states:
+  - "02"
+  - "26"
+  localities:
+  - "260550001"
+  glc_tiles: {W115N35: W115-W120}
+piedras_negras:
+  states:
+  - "05"
+  localities:
+  - "050250001"
+  glc_tiles: {W105N30: W105-W110}
+chetumal:
+  states:
+  - "23"
+  localities:
+  - "230040001"
+  glc_tiles: {W90N20: W85-W90}
+ciudad_acuna:
+  states:
+  - "05"
+  localities:
+  - "050020001"
+  glc_tiles: {W105N30: W105-W110}
+manzanillo:
+  states:
+  - "06"
+  localities:
+  - "060070001"
+  glc_tiles: {W105N20: W105-W110}
+cuautla:
+  states:
+  - "17"
+  localities:
+  - "170060001"
+  glc_tiles: {W100N20: W95-W100}
+zamora:
+  states:
+  - "16"
+  localities:
+  - "161080001"
+  glc_tiles: {W105N20: W105-W110, W105N25: W105-W110}
+fresnillo:
+  states:
+  - "32"
+  localities:
+  - "320100001"
+  glc_tiles: {W105N25: W105-W110}
+ciudad_valles:
+  states:
+  - "24"
+  localities:
+  - "240130001"
+  glc_tiles: {W100N25: W95-W100}
+cuauhtemoc:
+  states:
+  - "08"
+  localities:
+  - "080170001"
+  glc_tiles: {W110N30: W105-W110}
+iguala:
+  states:
+  - "12"
+  localities:
+  - "120350001"
+  glc_tiles: {W100N20: W95-W100}
+delicias:
+  states:
+  - "08"
+  localities:
+  - "080210001"
+  glc_tiles: {W110N30: W105-W110}
+navojoa:
+  states:
+  - "26"
+  localities:
+  - "260420001"
+  glc_tiles: {W110N30: W105-W110}
+guaymas:
+  states:
+  - "26"
+  localities:
+  - "260290001"
+  glc_tiles: {W115N30: W115-W120}
+parral:
+  states:
+  - "08"
+  localities:
+  - "080320001"
+  glc_tiles: {W110N30: W105-W110}
+comitan:
+  states:
+  - "07"
+  localities:
+  - "070190001"
+  glc_tiles: {W95N20: W95-W100}
+ciudad_guzman:
+  states:
+  - "14"
+  localities:
+  - "140230001"
+  glc_tiles: {W105N20: W105-W110}
+lagos_de_moreno:
+  states:
+  - "14"
+  localities:
+  - "140530001"
+  glc_tiles: {W105N25: W105-W110}
+tulancingo:
+  states:
+  - "13"
+  localities:
+  - "130770001"
+  glc_tiles: {W100N25: W95-W100}
+tuxtepec:
+  states:
+  - "20"
+  - "30"
+  localities:
+  - "201840001"
+  glc_tiles: {W100N20: W95-W100}
+apatzingan:
+  states:
+  - "16"
+  localities:
+  - "160060001"
+  glc_tiles: {W105N20: W105-W110}

@@ -1,0 +1,66 @@
+# {ent} = two-digit state code, {slug} and {ccu} come from states.csv
+sources:
+  iter_2000:
+    title: Censo 2000, principales resultados por localidad (ITER)
+    scope: national
+    url: https://www.inegi.org.mx/contenidos/programas/ccpv/2000/datosabiertos/cgpv2000_iter_00_csv.zip
+  iter_2010:
+    title: Censo 2010, principales resultados por localidad (ITER)
+    scope: national
+    url: https://www.inegi.org.mx/contenidos/programas/ccpv/2010/datosabiertos/iter_nal_2010_csv.zip
+  iter_2020:
+    title: Censo 2020, principales resultados por localidad (ITER)
+    scope: national
+    url: https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip
+  ageb_2010:
+    title: Censo 2010, resultados por AGEB y manzana urbana
+    scope: state
+    url: https://www.inegi.org.mx/contenidos/programas/ccpv/2010/datosabiertos/ageb_y_manzana/resageburb_{ent}_2010_csv.zip
+  ageb_2020:
+    title: Censo 2020, resultados por AGEB y manzana urbana
+    scope: state
+    url: https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ageb_mza_urbana_{ent}_cpv2020_csv.zip
+  eic_2025:
+    title: Encuesta Intercensal 2025, localidades de 50 000 y más habitantes
+    scope: state
+    url: https://www.inegi.org.mx/contenidos/app/scitel/eic2025_csv_PRLoc50k_{ent}.zip
+  conapo_ageb:
+    title: CONAPO, marginación urbana por AGEB 2000-2010
+    publisher: CONAPO
+    scope: national
+    url: https://conapo.segob.gob.mx/work/models/CONAPO/Datos_Abiertos/AGEB_Urbana/Base_marginacion_AGEB_00-10.csv
+  mg_2000:
+    title: Marco Geoestadístico 2000 (AGEB urbanas)
+    scope: national
+    url: https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marc_geo/702825292843_s.zip
+  ccu_2000:
+    title: Cartografía Censal Urbana 2000 (manzanas, vías y servicios en DXF)
+    scope: state
+    url: https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ccu/SHP_2000/{ccu}_s.zip
+  scince_2010:
+    title: SCINCE 2010 (AGEB, ejes viales y servicios)
+    scope: state
+    url: https://www.inegi.org.mx/contenidos/masiva/indicadores/inv/2016/{ent}_SCINCE_zip.zip
+  mg_2020:
+    title: Marco Geoestadístico, Censo 2020
+    scope: state
+    url: https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/889463807469/{ent}_{slug}.zip
+  mg_2025:
+    title: Marco Geoestadístico, Encuesta Intercensal 2025
+    scope: state
+    url: https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/{ent}_{slug}.zip
+  cem_v4:
+    title: Continuo de Elevaciones Mexicano 4.0, 15 m
+    scope: state
+    url: https://www.inegi.org.mx/app/geo2/elevacionesmex/DownloadFile.do?file=e{ent}_cem_r15_v4_tif.zip&res=15&entidad={ent}
+    filename: e{ent}_cem_r15_v4_tif.zip
+  glc_fcs30d:
+    title: GLC_FCS30D, cobertura del suelo 30 m, 2000-2022
+    publisher: Liu et al. (Zenodo 8239305), CC BY 4.0
+    scope: tile
+    url: https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_{archive}.zip/content
+    member: GLC_FCS30D_20002022_{tile}_Annual.tif
+  mg_2020_nacional:
+    title: Marco Geoestadístico, Censo 2020, integrado nacional (localidades y entidades)
+    scope: areas
+    url: https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/889463807469/mg_2020_integrado.zip

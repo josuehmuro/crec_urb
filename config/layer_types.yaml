@@ -1,0 +1,22 @@
+# unified type -> labels used by each source
+dxf_2000:
+  carretera: [CARRETERA]
+  ferrocarril: [FC]
+  escuela: [ESCUELA]
+  templo: [IGLESIA]
+  cementerio: [CEMENTERIO]
+  area_verde: [PLAZA_O_JARDIN]
+# GEOGRAFICO or GEOGRAFICO|TIPO in SCINCE 2010 and the 2020 and 2025 frameworks.
+# Since 2020 parks and gardens are a subtype of sports facilities.
+geografico:
+  carretera: [CARRETERA]
+  ferrocarril: [VÍA FÉRREA]
+  escuela: [ESCUELA]
+  templo: [TEMPLO]
+  cementerio: [CEMENTERIO]
+  area_verde:
+    - ÁREA VERDE
+    - PLAZA
+    - INSTALACIÓN DEPORTIVA O RECREATIVA|JARDÍN
+    - INSTALACIÓN DEPORTIVA O RECREATIVA|PARQUE
+    - INSTALACIÓN DEPORTIVA O RECREATIVA|ÁREAS VERDES

@@ -1,0 +1,5 @@
+area,cve_loc,desde,hasta,km2_inicio,km2_nuevos,modelo,nom_loc,nom_ent,crecimiento_pct
+zacatecas_guadalupe,320170001,2020,2030,33.916,6.39,xgboost_ampliado,Guadalupe,Zacatecas,18.841
+zacatecas_guadalupe,320560001,2020,2030,33.591,4.674,xgboost_ampliado,Zacatecas,Zacatecas,13.914
+zacatecas_guadalupe,320170001,2025,2035,35.027,6.257,xgboost_ampliado,Guadalupe,Zacatecas,17.863
+zacatecas_guadalupe,320560001,2025,2035,34.581,4.807,xgboost_ampliado,Zacatecas,Zacatecas,13.901

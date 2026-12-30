@@ -1,0 +1,26 @@
+variable,conjunto,num_articulo,descripcion,unidad,capa
+elevacion,articulo,1,Elevación del terreno,m,elevacion
+pendiente,articulo,2,Pendiente del terreno,grados,pendiente
+orientacion,articulo,3,Dirección de la pendiente (-1 = plano),grados,orientacion
+uso_suelo,articulo,4,Clase de uso de suelo,clase,cobertura
+dist_construido,articulo,5,Distancia a áreas construidas,m,construido
+dist_vias,articulo,6,Distancia a calles y carreteras,m,vias_servicios
+dist_ferrocarril,articulo,7,Distancia a vías férreas,m,vias_servicios
+dist_centro,articulo,8,Distancia al centro de la ciudad más cercana,m,centros
+dist_area_verde,articulo,9,Distancia a áreas verdes y plazas,m,vias_servicios
+dens_pob,articulo,10,Población por celda,personas,ageb
+dens_ocupada,articulo,11,Población ocupada por celda,personas,ageb
+dens_hog_jefa,articulo,12,Hogares con jefatura femenina por celda,hogares,ageb
+dens_hog_jefe,articulo,13,Hogares con jefatura masculina por celda,hogares,ageb
+dens_viviendas,articulo,15,Viviendas habitadas por celda,viviendas,ageb
+dist_templo,articulo,16,Distancia a templos,m,vias_servicios
+dist_cementerio,articulo,17,Distancia a cementerios,m,vias_servicios
+dist_escuela,articulo,18,Distancia a escuelas,m,vias_servicios
+dens_relig,articulo,19,Población con alguna religión por celda,personas,ageb
+frac_vecinos,articulo,20,Proporción construida de los 8 píxeles vecinos,0-1,construido
+dens_pob_cerca,ampliado,,Población por celda en el AGEB habitado más cercano,personas,ageb
+dens_ocupada_cerca,ampliado,,Población ocupada por celda en el AGEB habitado más cercano,personas,ageb
+dens_hog_jefa_cerca,ampliado,,Hogares con jefatura femenina por celda en el AGEB habitado más cercano,hogares,ageb
+dens_hog_jefe_cerca,ampliado,,Hogares con jefatura masculina por celda en el AGEB habitado más cercano,hogares,ageb
+dens_viviendas_cerca,ampliado,,Viviendas habitadas por celda en el AGEB habitado más cercano,viviendas,ageb
+dens_relig_cerca,ampliado,,Población con alguna religión por celda en el AGEB habitado más cercano,personas,ageb

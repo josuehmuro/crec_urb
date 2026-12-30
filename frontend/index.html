@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crecimiento urbano en México</title>
+  <meta name="description" content="Dónde han crecido las ciudades de México desde 2000 y dónde se espera que crezcan.">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main>
+    <section class="panel" aria-label="Controles y resultados">
+      <header>
+        <h1>Crecimiento urbano en México</h1>
+        <p>Elige una ciudad y dos años para ver dónde creció o dónde se espera que crezca.</p>
+        <p id="muestra" class="aviso" hidden></p>
+      </header>
+
+      <div class="controles">
+        <label for="ciudad">Ciudad</label>
+        <select id="ciudad"></select>
+        <fieldset id="desde"><legend>Desde</legend></fieldset>
+        <fieldset id="hasta"><legend>Hasta</legend></fieldset>
+      </div>
+
+      <div id="resultado" aria-live="polite">
+        <p class="cifra"><span id="cambio"></span> <span id="porcentaje"></span></p>
+        <p id="frase"></p>
+        <p id="poblacion"></p>
+      </div>
+
+      <figure>
+        <figcaption>Superficie construida (km²)</figcaption>
+        <svg id="grafica" role="img" aria-label="Superficie construida por año; los valores están en la tabla"></svg>
+      </figure>
+
+      <details>
+        <summary>Ver los datos</summary>
+        <div class="tabla"><table id="tabla"></table></div>
+      </details>
+      <details>
+        <summary>¿Qué tan confiable es?</summary>
+        <div id="confianza"></div>
+      </details>
+      <footer>
+        <p>Fuentes: INEGI (Censos 2000, 2010 y 2020, Encuesta Intercensal 2025 y Marco Geoestadístico), CONAPO y GLC_FCS30D.
+          Basado en Llamas-Valenzuela <i>et al.</i> (2024).</p>
+      </footer>
+    </section>
+
+    <section class="mapa" aria-label="Mapa">
+      <div id="mapa"></div>
+      <ul id="leyenda" aria-label="Leyenda"></ul>
+      <p id="carga" role="status" hidden>Cargando mapa…</p>
+    </section>
+  </main>
+  <script src="vendor/leaflet.js"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

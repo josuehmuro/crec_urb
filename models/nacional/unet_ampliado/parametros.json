@@ -1,0 +1,10 @@
+{
+  "dropout": 0.13531479441216418,
+  "filtros": 64,
+  "lr": 0.0005638418367064454,
+  "pasos": 1000.0,
+  "peso_positivos": 2.391219428787915,
+  "profundidad": 2,
+  "recorte": 256,
+  "weight_decay": 9.385199007895179e-06
+}

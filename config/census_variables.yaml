@@ -1,0 +1,33 @@
+# variable -> columns added together, per source. Suppressed cells ("*") mean 1 or 2.
+iter_2000:
+  pob: [pobtot]
+  ocupada: [pocupada]
+  hog_jefa: [hogjeff]
+  hog_jefe: [hogjefm]
+  viviendas: [totvivhab]
+  relig_5ymas: [p5_catolic, p5_ncatoli]
+  pob_5ymas: [p5_mas]
+iter_2010: &c2010
+  pob: [pobtot]
+  ocupada: [pocupada]
+  hog_jefa: [hogjef_f]
+  hog_jefe: [hogjef_m]
+  viviendas: [tvivhab]
+  relig: [pcatolica, pncatolica, potras_rel]
+ageb_2010: *c2010
+iter_2020: &c2020
+  pob: [pobtot]
+  ocupada: [pocupada]
+  hog_jefa: [hogjef_f]
+  hog_jefe: [hogjef_m]
+  viviendas: [tvivhab]
+  relig: [pcatolica, pro_crieva, potras_rel]
+  pob_vivpar: [ocupvivpar]
+  viviendas_vivpar: [tvivparhab]
+ageb_2020: *c2020
+eic_2025:
+  pob_vivpar: [ocupvivpar]
+  ocupada: [pocupada]
+  hog_jefa: [hogjef_f]
+  hog_jefe: [hogjef_m]
+  viviendas_vivpar: [vivparhab]

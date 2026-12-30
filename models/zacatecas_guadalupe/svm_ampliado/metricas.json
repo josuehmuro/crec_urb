@@ -1,0 +1,35 @@
+{
+  "modelo": "svm",
+  "variables": "ampliado",
+  "areas": [
+    "zacatecas_guadalupe"
+  ],
+  "combinaciones_probadas": 50,
+  "dispositivo": "cuda",
+  "ajuste_2000_2010": {
+    "pr_auc": 0.4642402476706891,
+    "roc_auc": 0.9296615550083138,
+    "acierto_k": 0.4726878777511689,
+    "precision": 0.412856496152105,
+    "recall": 0.6240164214847759,
+    "f1": 0.49693502247650184,
+    "figura_merito": 0.3306144643828168,
+    "exactitud": 0.92614,
+    "umbral": 1.3862391710281372,
+    "crecen_reales": 8769,
+    "crecen_predichos": 13254
+  },
+  "validacion_2010_2020": {
+    "pr_auc": 0.20162666934727264,
+    "roc_auc": 0.8617532799781356,
+    "acierto_k": 0.27300089481818923,
+    "precision": 0.16599872982502245,
+    "recall": 0.6166110794761246,
+    "f1": 0.261577748636897,
+    "figura_merito": 0.15046847705256472,
+    "exactitud": 0.8935870243604057,
+    "umbral": 1.3862391710281372,
+    "crecen_reales": 12293,
+    "crecen_predichos": 45663
+  }
+}
