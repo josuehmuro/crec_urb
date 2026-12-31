@@ -20,6 +20,7 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 17,
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
 }).addTo(mapa);
+mapa.createPane("color"); // debajo del mapa, para que sus nombres y calles se lean sobre el color
 
 // 2030 parte de los datos de 2020, así que no se puede comparar con 2025
 const valido = (a, b) => a < b && b in ciudad.km2 && !(previsto(b) && a > PREVISTOS[b]);
@@ -80,13 +81,13 @@ async function pintar() {
     const v = codigo[i];
     if (!(v & DENTRO)) continue;
     const c = v & a ? base : v & b ? nuevo : null;
-    if (c) foto.data.set([...c, v & a ? 175 : 235], 4 * i);
+    if (c) foto.data.set([...c, 255], 4 * i);
   }
   ctx.putImageData(foto, 0, 0);
   const blob = await new Promise((listo) => lienzo.toBlob(listo));
   if (mio !== turno) return;
   const anterior = capa;
-  capa = L.imageOverlay(URL.createObjectURL(blob), indice.areas[ciudad.area].limites, { alt: "" }).addTo(mapa);
+  capa = L.imageOverlay(URL.createObjectURL(blob), indice.areas[ciudad.area].limites, { alt: "", pane: "color" }).addTo(mapa);
   capa.once("load", () => {
     if (anterior) {
       anterior.remove();
