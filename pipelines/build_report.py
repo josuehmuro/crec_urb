@@ -34,8 +34,18 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
-\usepackage[letterpaper,margin=2.8cm]{geometry}
-\usepackage{amsmath,booktabs,graphicx,longtable,hyperref}
+\usepackage[letterpaper,margin=2.5cm]{geometry}
+\usepackage{amsmath,array,booktabs,caption,float,graphicx}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage[hidelinks]{hyperref}
+\captionsetup[table]{position=top,skip=6pt}
+\raggedbottom
+\emergencystretch=3em
+\widowpenalty=10000
+\clubpenalty=10000
+\makeatletter
+\@beginparpenalty=10000 %% a list never starts on a new page, away from its first line
+\makeatother
 \title{\textsc{Resumen de resultados\\ Predicción de crecimiento urbano}}
 \author{Josue Hazael Muro Díaz}
 \date{%s}
@@ -62,25 +72,41 @@ def table(rows, header, caption, key, align=None):
     body = "\n".join(" & ".join(map(str, r)) + r" \\" for r in rows)
     return "\n".join(
         [
-            r"\begin{table}[htbp]\centering\small", rf"\caption{{{caption}}}\label{{tab:{key}}}",
+            r"\begin{table}[H]\centering\small", rf"\caption{{{caption}}}\label{{tab:{key}}}",
             rf"\begin{{tabular}}{{{align}}}", r"\toprule", " & ".join(header) + r" \\", r"\midrule",
             body, r"\bottomrule", r"\end{tabular}", r"\end{table}", "",
         ]
     )
 
 
+def side_by_side(tables):
+    """Two narrow tables per row, each with its own caption."""
+    start, end = r"\begin{table}[H]\centering\small" + "\n", r"\end{table}" + "\n"
+    boxes = [r"\begin{minipage}[t]{0.49\textwidth}\centering" + "\n" + t.removeprefix(start).removesuffix(end)
+             + r"\end{minipage}" for t in tables]
+    return "\n".join(start + "\\hfill\n".join(boxes[i:i + 2]) + "\n" + end for i in range(0, len(boxes), 2))
+
+
+def tight(kind, items, gap=2):
+    return "\n".join([rf"\begin{{{kind}}}\setlength{{\itemsep}}{{{gap}pt}}\setlength{{\parskip}}{{0pt}}",
+                      *(rf"\item {i}" for i in items), rf"\end{{{kind}}}"])
+
+
 def figure(name, caption, width=0.8):
     return "\n".join(
         [
-            r"\begin{figure}[htbp]\centering", rf"\includegraphics[width={width}\textwidth]{{{name}.png}}",
+            r"\begin{figure}[H]\centering", rf"\includegraphics[width={width}\textwidth]{{{name}.png}}",
             rf"\caption{{{caption}}}\label{{fig:{name}}}", r"\end{figure}", "",
         ]
     )
 
 
+def flat(params):
+    """Settings that depend on another one (the kernel's) as rows of their own."""
+    return {k: v for key, value in params.items() for k, v in (value if isinstance(value, dict) else {key: value}).items()}
+
+
 def parameter(value):
-    if isinstance(value, dict):
-        return ", ".join(f"{tt(k)}={parameter(v)}" for k, v in value.items())
     if isinstance(value, list):
         return "--".join(parameter(v) for v in value)
     return f"{value:.4g}" if isinstance(value, float) else tt(value) if isinstance(value, str) else str(value)
@@ -119,34 +145,31 @@ def main(names):
         "problema es la siguiente: dada la información de un año $t$, ¿un píxel de 30\\,m $\\times$ 30\\,m que no está "
         "construido lo estará en $t+10$? En caso afirmativo, la variable a predecir (\\texttt{crece}) es 1; en caso "
         "contrario, es 0. Este fue el conjunto de variables:\n")
-    add(r"\begin{itemize}")
-    for category, items in CATEGORIES.items():
-        add(rf"\item \textbf{{{category}}}" + "\n" + r"\begin{itemize}")
-        add("\n".join(rf"\item {described[v]} ({tt(v)})" for v in items) + "\n" + r"\end{itemize}")
-    add(r"\end{itemize}")
+    add(tight("itemize", (rf"\textbf{{{category}}}" + "\n" + tight("itemize", (f"{described[v]} ({tt(v)})" for v in items), 0)
+                          for category, items in CATEGORIES.items()), 1) + "\n")
     add("Se usaron dos conjuntos de variables. La diferencia entre ellos es el tratamiento de las densidades:\n")
-    add(r"\begin{enumerate}")
-    add(rf"\item \texttt{{articulo}}: las {len(SETS['articulo'])} variables de la lista anterior.")
-    add(rf"\item \texttt{{ampliado}}: además, las densidades del AGEB habitado más cercano ({len(VARIABLES)} variables), "
-        "pues casi todos los píxeles sin construir están fuera de los AGEB y su densidad es cero.")
-    add(r"\end{enumerate}")
+    add(tight("enumerate", (
+        rf"\texttt{{articulo}}: las {len(SETS['articulo'])} variables de la lista anterior.",
+        rf"\texttt{{ampliado}}: además, las densidades del AGEB habitado más cercano ({len(VARIABLES)} variables), "
+        "pues casi todos los píxeles sin construir están fuera de los AGEB y su densidad es cero.")) + "\n")
     add("El ingreso no se incluyó: no existe una medida comparable entre 2000, 2010 y 2020.\n")
 
     add(r"\subsection{Base de datos}")
     add(f"La base tiene {number(totals['candidatos'].sum())} registros, uno por píxel sin construir y periodo "
         f"(tabla \\ref{{tab:periodos}}). Se construyó con {len(raw)} archivos originales "
-        f"({number(raw['bytes'].sum() / 1e9, 1)}\\,GB); la dirección, fecha y suma SHA-256 de cada uno están en "
-        "\\texttt{config/raw\\_manifest.csv}. Un píxel se considera construido si lo indica el satélite "
+        f"({number(raw['bytes'].sum() / 1e9, 1)}\\,GB, tabla \\ref{{tab:fuentes}}); la dirección, fecha y suma SHA-256 de cada uno "
+        "están en \\texttt{config/raw\\_manifest.csv}. Un píxel se considera construido si lo indica el satélite "
         "(GLC\\_FCS30D) o si está dentro de una manzana del INEGI.\n")
     add(table(
-        [[p, number(r.candidatos), number(r.crecen), number(100 * r.crecen / r.candidatos, 2), number(r.sin_fecha)]
+        [[p.replace("-", "--"), number(r.candidatos), number(r.crecen), number(100 * r.crecen / r.candidatos, 2),
+          number(r.sin_fecha)]
          for p, r in totals.iterrows()],
         ["Periodo", "Registros", "Crecen", r"\% que crece", "Sin fecha"],
         "Tamaño de la base por periodo. Sin fecha: píxeles excluidos por no saberse cuándo se construyeron.", "periodos"))
     sources = raw.groupby(["title", "publisher"]).agg(n=("path", "size"), mb=("bytes", "sum")).reset_index()
     add(table(
         [[r.title.replace("_", r"\_"), r.publisher.split(",")[0], r.n, number(r.mb / 1e6)] for r in sources.itertuples()],
-        ["Fuente", "Origen", "Archivos", "MB"], "Fuentes de información.", "fuentes", "p{8.2cm}p{3.2cm}cc"))
+        ["Fuente", "Origen", "Archivos", "MB"], "Fuentes de información.", "fuentes", "P{8.6cm}P{3.4cm}cc"))
 
     add(r"\section{Resultados}")
     held = "ciudades completas" if len(areas) >= data.MANY_AREAS else "bloques de 3\\,km"
@@ -161,7 +184,7 @@ def main(names):
     add(f"El conjunto de datos es altamente desbalanceado ({number(y.sum())} positivos contra {number((~y).sum())} "
         "negativos en 2010--2020), de ahí que la métrica de mayor relevancia sea PR-AUC. Una predicción aleatoria "
         f"tendría un valor de {chance:.3f}; el PR-AUC del mejor modelo, {label(best)}, fue "
-        f"{models.loc[best, 'pr_auc'] / chance:.1f} veces mejor que aleatoria.\n")
+        f"{models.loc[best, 'pr_auc'] / chance:.1f} veces mejor que aleatoria (tabla \\ref{{tab:modelos}}).\n")
     order = [*models.index, "solo_distancia", "sin_cambio"]
     titles = {"solo_distancia": "Solo distancia a lo construido", "sin_cambio": "Sin cambio"}
     add(table(
@@ -171,7 +194,8 @@ def main(names):
         ["Modelo", "PR-AUC", "Acierto@k", "F1", "Figura de mérito", "Exactitud"],
         "Resultados en 2010--2020. $k$ es el número de píxeles que crecieron.", "modelos"))
     winners = [label(m) for m in models.index if models.loc[m, "supera_distancia"]]
-    verdict = f"Superan claramente a esa regla: {', '.join(winners)}." if winners else "Ningún modelo la supera claramente."
+    verdict = "Todos los modelos la superan claramente." if len(winners) == len(models) else (
+        f"Superan claramente a esa regla: {', '.join(winners)}." if winners else "Ningún modelo la supera claramente.")
     add("Se destaca la comparación con la regla más simple, que ordena los píxeles solo por su distancia a lo "
         f"construido (figura \\ref{{fig:mejora}}). {verdict}\n")
     save(plots.against_distance(ranking), "mejora")
@@ -182,25 +206,25 @@ def main(names):
     verdict = f"mejoró de forma medible a: {', '.join(helped)}" if helped else "no mejoró de forma medible a ningún modelo"
     verdict += f", y empeoró a: {', '.join(hurt)}" if hurt else ""
     add(f"Agregar las densidades del AGEB más cercano {verdict}.\n")
-    for kind in dict.fromkeys(m.rsplit("_", 1)[0] for m in models.index):
-        found = {m.rsplit("_", 1)[1]: json.loads((folder / m / "parametros.json").read_text(encoding="utf-8"))
-                 for m in models.index if m.startswith(kind + "_")}
+    tables, kinds = [], list(dict.fromkeys(m.rsplit("_", 1)[0] for m in models.index))
+    for kind in kinds:
+        found = {s: flat(json.loads((folder / f"{kind}_{s}" / "parametros.json").read_text(encoding="utf-8")))
+                 for s in SETS if f"{kind}_{s}" in models.index}
         keys = list(dict.fromkeys(k for p in found.values() for k in p))
-        add(table([[tt(k), *(parameter(p.get(k, "--")) for p in found.values())] for k in keys],
-                  ["Hiperparámetro", *map(tt, found)], f"Hiperparámetros óptimos encontrados para {MODELS[kind]}.", kind))
+        tables.append(table([[tt(k), *(parameter(p[k]) if k in p else "--" for p in found.values())] for k in keys],
+                            ["Hiperparámetro", *map(tt, found)], f"Hiperparámetros de {MODELS[kind]}.", kind))
+    refs = [f"\\ref{{tab:{k}}}" for k in kinds]
+    which_ones = f"Las tablas {refs[0]} a {refs[-1]} muestran" if len(refs) > 1 else f"La tabla {refs[0]} muestra"
+    add(f"{which_ones} los hiperparámetros elegidos en la búsqueda.\n")
+    add(side_by_side(tables))
 
     add(r"\section{Evaluando el mejor modelo}")
-    add("Previo a analizar el modelo, se presenta un mapa de calor de la correlación de las variables "
-        "(figura \\ref{fig:correlacion}).\n")
-    save(plots.correlation(test[VARIABLES].drop(columns="uso_suelo").sample(min(len(test), 200_000), random_state=0)),
-         "correlacion")
-    add(figure("correlacion", "Mapa de calor por correlación entre variables, 2010."))
     scores = {best: plots.scores_of(name, best)["puntaje"].to_numpy(), "solo_distancia": -test["dist_construido"].to_numpy()}
     save(plots.precision_recall(y, scores, list(scores)), "curva_pr")
     predicted, real = ranking.loc[best, "crecen_predichos"], ranking.loc[best, "crecen_reales"]
     add(f"Con el umbral elegido en 2000--2010, el modelo marca {number(predicted)} píxeles como crecimiento, "
         f"{predicted / real:.1f} veces los {number(real)} que crecieron en realidad "
-        "(figura \\ref{fig:curva_pr}).\n")
+        "(figura \\ref{fig:curva_pr})." + (" La tabla \\ref{tab:areas} separa los resultados por área.\n" if len(areas) > 1 else "\n"))
     add(figure("curva_pr", "Curva Precision-Recall del mejor modelo.", 0.7))
     per_area = pd.read_csv(folder / "por_area.csv").sort_values(best, ascending=False)
     shown = per_area if len(per_area) <= 20 else pd.concat([per_area.head(10), per_area.tail(10)])
@@ -218,9 +242,13 @@ def main(names):
         values = pd.Series(shap, index=encoder.names)
         save(plots.importance(values), "shap")
         leaders = ", ".join(tt(v) for v in values.sort_values(ascending=False).index[:5])
-        add("Por último, se presentan los mayores valores absolutos de las SHapley Additive exPlanations (SHAP) de "
-            f"{label(boosted)}. Las variables con mayor importancia fueron {leaders}.\n")
+        add("También se presentan los mayores valores absolutos de las SHapley Additive exPlanations (SHAP) de "
+            f"{label(boosted)} (figura \\ref{{fig:shap}}). Las variables con mayor importancia fueron {leaders}.\n")
         add(figure("shap", "Top 15 de variables según su valor SHAP.", 0.75))
+    add("Por último, la figura \\ref{fig:correlacion} es un mapa de calor de la correlación entre las variables.\n")
+    sample = test[VARIABLES].drop(columns="uso_suelo").sample(min(len(test), 200_000), random_state=0)
+    save(plots.correlation(sample, plots.plt.subplots(figsize=(5.2, 3.4))[1], font=5.5), "correlacion")
+    add(figure("correlacion", "Mapa de calor por correlación entre variables, 2010.", 0.65))
 
     path = folder / "predicciones.csv"
     if path.exists():
@@ -230,21 +258,21 @@ def main(names):
             "información de 2020 únicamente, y a 2035, con información de 2025 imputada. La imputación multiplica el "
             "valor de cada AGEB en 2020 por el cambio de su localidad entre el Censo 2020 y la Encuesta Intercensal "
             "2025. El modelo decide dónde se crece; cuánto se crece es un supuesto: cada área repite su crecimiento "
-            "de 2010--2020.\n")
+            "de 2010--2020. La figura \\ref{fig:mapa_2030} y la tabla \\ref{tab:futuro} muestran los resultados.\n")
+        largest = future.groupby("area")["km2_nuevos"].sum().idxmax()
+        save(plots.growth_map(largest, 2030), "mapa_2030")
+        add(figure("mapa_2030", f"Crecimiento predicho a 2030 en {tt(largest)}.", 0.6))
         wide = future.pivot_table(index=["nom_loc", "nom_ent"], columns="hasta", values=["km2_inicio", "km2_nuevos"])
         wide = wide.sort_values(("km2_nuevos", 2030), ascending=False).head(20)
         columns = [(value, year) for year in (2030, 2035) for value in ("km2_inicio", "km2_nuevos")]
         add(table([[*city, *(number(r[c], 1) for c in columns)] for city, r in wide.iterrows()],
                   ["Localidad", "Entidad", "2020", "Nuevos a 2030", "2025", "Nuevos a 2035"],
-                  "Superficie construida y crecimiento predicho (km$^2$), 20 localidades con mayor crecimiento.",
+                  f"Superficie construida y crecimiento predicho (km$^2$) en las {len(wide)} localidades que más crecen.",
                   "futuro", "llcccc"))
-        largest = future.groupby("area")["km2_nuevos"].sum().idxmax()
-        save(plots.growth_map(largest, 2030), "mapa_2030")
-        add(figure("mapa_2030", f"Crecimiento predicho a 2030 en {tt(largest)}."))
 
+    add(r"\begin{samepage}")
     add(r"\section{Advertencias}")
-    add(r"\begin{itemize}")
-    for item in (
+    add(tight("itemize", (
         "Los mapas son un escenario, no un pronóstico de cuánto crecerá cada ciudad: la cantidad es un supuesto.",
         "La información de 2025 es una imputación. La Encuesta Intercensal tiene error de muestreo y no distingue "
         "AGEB, por lo que las diferencias dentro de cada ciudad provienen de 2020.",
@@ -255,9 +283,8 @@ def main(names):
         "Un píxel construido no vuelve a ser no construido; la pérdida de superficie urbana no se mide.",
         "La exactitud es engañosa en este problema: suponer que nada cambia ya obtiene "
         f"{100 * ranking.loc['sin_cambio', 'exactitud']:.1f}\\%.",
-    ):
-        add(rf"\item {item}")
-    add("\\end{itemize}\n\\end{document}")
+    )))
+    add("\\end{samepage}\n\\end{document}")
 
     tex = out / "resultados.tex"
     tex.write_text("\n".join(text), encoding="utf-8", newline="\n")

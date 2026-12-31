@@ -84,7 +84,7 @@ def precision_recall(y, scores, highlight, ax=None):
         style = {"color": colors[run], "lw": 2, "label": run} if run in colors else {"color": REST, "lw": 1}
         ax.plot(recall[::step], precision[::step], drawstyle="steps-post", **style)
     ax.axhline(np.mean(y), color=SOFT, lw=1, ls=":")
-    ax.annotate("azar", (1, np.mean(y)), ha="right", va="bottom", color=SOFT, fontsize=8)
+    ax.annotate("azar", (0.01, np.mean(y)), ha="left", va="bottom", color=SOFT, fontsize=8)
     ax.set(xlabel="Recall", ylabel="Precisión", xlim=(0, 1), ylim=(0, 1), title="Curva Precision-Recall, 2010-2020")
     ax.grid(color=GRID, lw=0.6)
     ax.legend(loc="upper right")
@@ -135,17 +135,20 @@ def search_history(searches, ax=None):
     return ax
 
 
-def correlation(table, ax=None):
-    """Correlation between variables. Blue = opposite, red = together, grey = unrelated."""
+def correlation(table, ax=None, font=7):
+    """Correlation between variables. Blue = opposite, red = together, grey = unrelated. Columns go by number."""
     from matplotlib.colors import LinearSegmentedColormap
 
     corr = table.corr()
     ax = ax or plt.subplots(figsize=(8, 7))[1]
     ramp = LinearSegmentedColormap.from_list("div", ["#1757ac", "#84b9f3", "#efefef", "#f2a3a3", "#c02f30"])
     image = ax.imshow(corr, cmap=ramp, vmin=-1, vmax=1)
-    ax.set_xticks(range(len(corr)), corr.columns, rotation=90, fontsize=7)
-    ax.set_yticks(range(len(corr)), corr.columns, fontsize=7)
-    ax.figure.colorbar(image, ax=ax, shrink=0.7).outline.set_visible(False)
+    ax.set_xticks(range(len(corr)), range(1, len(corr) + 1), fontsize=font - 1)
+    ax.set_yticks(range(len(corr)), [f"{name}  {i}" for i, name in enumerate(corr.columns, 1)], fontsize=font)
+    ax.tick_params(length=2)
+    bar = ax.figure.colorbar(image, ax=ax, shrink=0.7)
+    bar.ax.tick_params(labelsize=font + 0.5)
+    bar.outline.set_visible(False)
     return ax
 
 
