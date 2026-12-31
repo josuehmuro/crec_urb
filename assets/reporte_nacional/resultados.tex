@@ -102,9 +102,9 @@ SCINCE 2010 (AGEB, ejes viales y servicios) & INEGI & 32 & 1\,258 \\
 \end{table}
 
 \section{Resultados}
-El ajuste de hiperparámetros se llevó a cabo solo con el periodo 2000--2010, separando ciudades completas para que píxeles vecinos no estuvieran a la vez en entrenamiento y evaluación. El periodo 2010--2020 se usó una sola vez, para las métricas finales.
+El ajuste de hiperparámetros se llevó a cabo solo con el periodo 2000--2010, separando ciudades completas para que píxeles vecinos no estuvieran a la vez en entrenamiento y evaluación. El periodo 2010--2020 solo se usó para las métricas finales. Se ajustaron de nuevo, tras conocer sus primeras métricas: U-Net (\texttt{articulo}), U-Net (\texttt{ampliado}), XGBoost (\texttt{articulo}), XGBoost (\texttt{ampliado}); se reporta el último ajuste.
 
-El conjunto de datos es altamente desbalanceado (73\,340 positivos contra 1\,926\,661 negativos en 2010--2020), de ahí que la métrica de mayor relevancia sea PR-AUC. Una predicción aleatoria tendría un valor de 0.037; el PR-AUC del mejor modelo, U-Net (\texttt{ampliado}), fue 6.1 veces mejor que aleatoria.
+El conjunto de datos es altamente desbalanceado (73\,340 positivos contra 1\,926\,661 negativos en 2010--2020), de ahí que la métrica de mayor relevancia sea PR-AUC. Una predicción aleatoria tendría un valor de 0.037; el PR-AUC del mejor modelo, U-Net (\texttt{articulo}), fue 6.2 veces mejor que aleatoria.
 
 \begin{table}[htbp]\centering\small
 \caption{Resultados en 2010--2020. $k$ es el número de píxeles que crecieron.}\label{tab:modelos}
@@ -112,10 +112,10 @@ El conjunto de datos es altamente desbalanceado (73\,340 positivos contra 1\,926
 \toprule
 Modelo & PR-AUC & Acierto@k & F1 & Figura de mérito & Exactitud \\
 \midrule
-U-Net (\texttt{ampliado}) & 0.2253 & 0.2868 & 0.3064 & 0.1809 & 0.8937 \\
-U-Net (\texttt{articulo}) & 0.2219 & 0.2826 & 0.3069 & 0.1813 & 0.8942 \\
-XGBoost (\texttt{ampliado}) & 0.2172 & 0.2761 & 0.2883 & 0.1684 & 0.8837 \\
-XGBoost (\texttt{articulo}) & 0.2122 & 0.2693 & 0.2891 & 0.1690 & 0.8884 \\
+U-Net (\texttt{articulo}) & 0.2269 & 0.2864 & 0.3124 & 0.1851 & 0.8998 \\
+U-Net (\texttt{ampliado}) & 0.2248 & 0.2827 & 0.3082 & 0.1821 & 0.8971 \\
+XGBoost (\texttt{articulo}) & 0.2145 & 0.2734 & 0.2921 & 0.1710 & 0.8909 \\
+XGBoost (\texttt{ampliado}) & 0.2144 & 0.2719 & 0.2870 & 0.1676 & 0.8841 \\
 Red neuronal (\texttt{articulo}) & 0.2109 & 0.2682 & 0.2816 & 0.1639 & 0.8841 \\
 SVM (\texttt{ampliado}) & 0.2004 & 0.2531 & 0.2812 & 0.1636 & 0.8888 \\
 Red neuronal (\texttt{ampliado}) & 0.1984 & 0.2555 & 0.2725 & 0.1577 & 0.8820 \\
@@ -126,29 +126,29 @@ Sin cambio & 0.0367 & -- & 0.0000 & 0.0000 & 0.9633 \\
 \end{tabular}
 \end{table}
 
-Se destaca la comparación con la regla más simple, que ordena los píxeles solo por su distancia a lo construido (figura \ref{fig:mejora}). Superan claramente a esa regla: U-Net (\texttt{ampliado}), U-Net (\texttt{articulo}), XGBoost (\texttt{ampliado}), XGBoost (\texttt{articulo}), Red neuronal (\texttt{articulo}), SVM (\texttt{ampliado}), Red neuronal (\texttt{ampliado}), SVM (\texttt{articulo}).
+Se destaca la comparación con la regla más simple, que ordena los píxeles solo por su distancia a lo construido (figura \ref{fig:mejora}). Superan claramente a esa regla: U-Net (\texttt{articulo}), U-Net (\texttt{ampliado}), XGBoost (\texttt{articulo}), XGBoost (\texttt{ampliado}), Red neuronal (\texttt{articulo}), SVM (\texttt{ampliado}), Red neuronal (\texttt{ampliado}), SVM (\texttt{articulo}).
 
 \begin{figure}[htbp]\centering
 \includegraphics[width=0.8\textwidth]{mejora.png}
 \caption{Mejora en PR-AUC frente a usar solo la distancia, con intervalos del 95\%.}\label{fig:mejora}
 \end{figure}
 
-Agregar las densidades del AGEB más cercano mejoró de forma medible a: SVM, U-Net, XGBoost, y empeoró a: Red neuronal.
+Agregar las densidades del AGEB más cercano mejoró de forma medible a: SVM, y empeoró a: Red neuronal.
 
 \begin{table}[htbp]\centering\small
 \caption{Hiperparámetros óptimos encontrados para U-Net.}\label{tab:unet}
 \begin{tabular}{lcc}
 \toprule
-Hiperparámetro & \texttt{ampliado} & \texttt{articulo} \\
+Hiperparámetro & \texttt{articulo} & \texttt{ampliado} \\
 \midrule
-\texttt{dropout} & 0.1353 & 0.1353 \\
-\texttt{filtros} & 64 & 64 \\
-\texttt{lr} & 0.0005638 & 0.0005638 \\
-\texttt{pasos} & 1000 & 1000 \\
-\texttt{peso\_positivos} & 2.391 & 2.391 \\
-\texttt{profundidad} & 2 & 2 \\
+\texttt{dropout} & 0.3387 & 0.3672 \\
+\texttt{filtros} & 96 & 96 \\
+\texttt{lr} & 0.0001094 & 0.0001047 \\
+\texttt{pasos} & 1750 & 3000 \\
+\texttt{peso\_positivos} & 5.165 & 4.9 \\
+\texttt{profundidad} & 2 & 3 \\
 \texttt{recorte} & 256 & 256 \\
-\texttt{weight\_decay} & 9.385e-06 & 9.385e-06 \\
+\texttt{weight\_decay} & 8.933e-05 & 2.305e-06 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -157,16 +157,16 @@ Hiperparámetro & \texttt{ampliado} & \texttt{articulo} \\
 \caption{Hiperparámetros óptimos encontrados para XGBoost.}\label{tab:xgboost}
 \begin{tabular}{lcc}
 \toprule
-Hiperparámetro & \texttt{ampliado} & \texttt{articulo} \\
+Hiperparámetro & \texttt{articulo} & \texttt{ampliado} \\
 \midrule
-\texttt{colsample\_bytree} & 0.6175 & 0.4914 \\
-\texttt{gamma} & 1.189 & 4.512 \\
-\texttt{learning\_rate} & 0.0102 & 0.01279 \\
-\texttt{max\_depth} & 8 & 7 \\
-\texttt{min\_child\_weight} & 6.304 & 20.36 \\
-\texttt{n\_estimators} & 400 & 200 \\
-\texttt{reg\_lambda} & 0.1118 & 0.5549 \\
-\texttt{subsample} & 0.8398 & 0.9136 \\
+\texttt{colsample\_bytree} & 0.4914 & 0.6387 \\
+\texttt{gamma} & 4.512 & 4.599 \\
+\texttt{learning\_rate} & 0.004188 & 0.003014 \\
+\texttt{max\_depth} & 10 & 10 \\
+\texttt{min\_child\_weight} & 20.36 & 5.56 \\
+\texttt{n\_estimators} & 450 & 500 \\
+\texttt{reg\_lambda} & 0.5549 & 0.1972 \\
+\texttt{subsample} & 0.9136 & 0.9614 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -207,7 +207,7 @@ Previo a analizar el modelo, se presenta un mapa de calor de la correlación de 
 \caption{Mapa de calor por correlación entre variables, 2010.}\label{fig:correlacion}
 \end{figure}
 
-Con el umbral elegido en 2000--2010, el modelo marca 233\,241 píxeles como crecimiento, 3.2 veces los 73\,340 que crecieron en realidad (figura \ref{fig:curva_pr}).
+Con el umbral elegido en 2000--2010, el modelo marca 218\,058 píxeles como crecimiento, 3.0 veces los 73\,340 que crecieron en realidad (figura \ref{fig:curva_pr}).
 
 \begin{figure}[htbp]\centering
 \includegraphics[width=0.7\textwidth]{curva_pr.png}
@@ -220,31 +220,31 @@ Con el umbral elegido en 2000--2010, el modelo marca 233\,241 píxeles como crec
 \toprule
 Área & \% que creció & PR-AUC del modelo & PR-AUC de la distancia \\
 \midrule
-\texttt{merida} & 8.3 & 0.400 & 0.303 \\
-\texttt{manzanillo} & 2.8 & 0.398 & 0.225 \\
-\texttt{monterrey} & 7.4 & 0.386 & 0.257 \\
-\texttt{zacatecas\_guadalupe} & 3.2 & 0.341 & 0.234 \\
-\texttt{cancun} & 4.3 & 0.317 & 0.211 \\
-\texttt{queretaro} & 9.1 & 0.312 & 0.279 \\
-\texttt{nogales} & 2.7 & 0.310 & 0.250 \\
+\texttt{manzanillo} & 2.8 & 0.401 & 0.225 \\
+\texttt{merida} & 8.3 & 0.398 & 0.303 \\
+\texttt{monterrey} & 7.4 & 0.380 & 0.257 \\
+\texttt{zacatecas\_guadalupe} & 3.2 & 0.343 & 0.234 \\
+\texttt{nogales} & 2.7 & 0.332 & 0.250 \\
+\texttt{ciudad\_del\_carmen} & 1.9 & 0.331 & 0.213 \\
+\texttt{queretaro} & 9.1 & 0.316 & 0.279 \\
+\texttt{durango} & 3.9 & 0.309 & 0.185 \\
 \texttt{leon} & 6.5 & 0.308 & 0.180 \\
-\texttt{durango} & 3.9 & 0.305 & 0.185 \\
-\texttt{guadalajara} & 7.1 & 0.300 & 0.229 \\
-\texttt{tehuacan} & 2.8 & 0.139 & 0.141 \\
-\texttt{ciudad\_guzman} & 2.6 & 0.138 & 0.123 \\
-\texttt{ciudad\_obregon} & 2.3 & 0.137 & 0.094 \\
-\texttt{san\_cristobal\_de\_las\_casas} & 1.6 & 0.128 & 0.103 \\
-\texttt{poza\_rica} & 1.6 & 0.127 & 0.098 \\
-\texttt{tuxtla\_gutierrez} & 1.7 & 0.120 & 0.152 \\
-\texttt{comitan} & 1.9 & 0.119 & 0.122 \\
-\texttt{ensenada} & 2.1 & 0.093 & 0.091 \\
-\texttt{lagos\_de\_moreno} & 1.7 & 0.088 & 0.077 \\
-\texttt{tuxtepec} & 0.6 & 0.053 & 0.066 \\
+\texttt{la\_laguna} & 3.8 & 0.302 & 0.125 \\
+\texttt{tijuana} & 4.9 & 0.141 & 0.138 \\
+\texttt{villahermosa} & 3.0 & 0.137 & 0.163 \\
+\texttt{ciudad\_guzman} & 2.6 & 0.137 & 0.123 \\
+\texttt{san\_cristobal\_de\_las\_casas} & 1.6 & 0.132 & 0.103 \\
+\texttt{poza\_rica} & 1.6 & 0.129 & 0.098 \\
+\texttt{comitan} & 1.9 & 0.122 & 0.122 \\
+\texttt{tuxtla\_gutierrez} & 1.7 & 0.122 & 0.152 \\
+\texttt{ensenada} & 2.1 & 0.096 & 0.091 \\
+\texttt{lagos\_de\_moreno} & 1.7 & 0.081 & 0.077 \\
+\texttt{tuxtepec} & 0.6 & 0.061 & 0.066 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Por último, se presentan los mayores valores absolutos de las SHapley Additive exPlanations (SHAP) de XGBoost (\texttt{ampliado}). Las variables con mayor importancia fueron \texttt{dist\_construido}, \texttt{dist\_vias}, \texttt{frac\_vecinos}, \texttt{dist\_area\_verde}, \texttt{pendiente}.
+Por último, se presentan los mayores valores absolutos de las SHapley Additive exPlanations (SHAP) de XGBoost (\texttt{articulo}). Las variables con mayor importancia fueron \texttt{dist\_construido}, \texttt{dist\_vias}, \texttt{frac\_vecinos}, \texttt{dist\_area\_verde}, \texttt{dist\_escuela}.
 
 \begin{figure}[htbp]\centering
 \includegraphics[width=0.75\textwidth]{shap.png}
@@ -260,26 +260,26 @@ Se hicieron dos predicciones con el mejor modelo, entrenado de nuevo con ambos p
 \toprule
 Localidad & Entidad & 2020 & Nuevos a 2030 & 2025 & Nuevos a 2035 \\
 \midrule
-Mérida & Yucatán & 299.8 & 35.7 & 308.0 & 35.6 \\
+Mérida & Yucatán & 299.8 & 35.9 & 308.0 & 35.9 \\
 León de los Aldama & Guanajuato & 267.1 & 31.1 & 273.6 & 31.1 \\
-Santiago de Querétaro & Querétaro & 199.0 & 26.9 & 204.1 & 26.8 \\
-Ciudad Apodaca & Nuevo León & 133.5 & 23.5 & 138.4 & 21.7 \\
+Santiago de Querétaro & Querétaro & 199.0 & 26.7 & 204.1 & 26.2 \\
+Ciudad Apodaca & Nuevo León & 133.5 & 23.3 & 138.4 & 21.1 \\
 Chihuahua & Chihuahua & 282.9 & 22.5 & 289.9 & 22.5 \\
-San Luis Potosí & San Luis Potosí & 216.4 & 22.3 & 218.9 & 22.5 \\
+San Luis Potosí & San Luis Potosí & 216.4 & 22.3 & 218.9 & 22.7 \\
+Tijuana & Baja California & 273.8 & 22.0 & 289.4 & 22.0 \\
 Mexicali & Baja California & 185.2 & 21.7 & 194.0 & 21.7 \\
-Tijuana & Baja California & 273.8 & 21.6 & 289.4 & 21.8 \\
 Hermosillo & Sonora & 213.9 & 20.1 & 218.4 & 20.1 \\
-Ciudad General Escobedo & Nuevo León & 127.5 & 19.6 & 131.0 & 21.3 \\
+Ciudad General Escobedo & Nuevo León & 127.5 & 19.8 & 131.0 & 20.7 \\
 Aguascalientes & Aguascalientes & 182.6 & 19.5 & 187.6 & 19.5 \\
-Ciudad Benito Juárez & Nuevo León & 74.3 & 18.6 & 80.0 & 18.2 \\
+Ciudad Benito Juárez & Nuevo León & 74.3 & 17.7 & 80.0 & 18.3 \\
 Morelia & Michoacán de Ocampo & 176.1 & 17.3 & 180.7 & 17.3 \\
 Victoria de Durango & Durango & 125.9 & 16.7 & 130.5 & 16.7 \\
 Cancún & Quintana Roo & 167.0 & 15.3 & 171.8 & 15.3 \\
-Tlaquepaque & Jalisco & 142.9 & 14.8 & 145.7 & 14.9 \\
-Heroica Puebla de Zaragoza & Puebla & 390.6 & 14.4 & 394.2 & 14.3 \\
-Irapuato & Guanajuato & 110.5 & 14.0 & 112.3 & 13.6 \\
-Reynosa & Tamaulipas & 186.3 & 12.5 & 189.6 & 12.5 \\
+Heroica Puebla de Zaragoza & Puebla & 390.6 & 14.9 & 394.2 & 14.6 \\
+Irapuato & Guanajuato & 110.5 & 13.9 & 112.3 & 13.4 \\
 La Paz & Baja California Sur & 86.7 & 12.3 & 90.7 & 12.3 \\
+Tlaquepaque & Jalisco & 142.9 & 12.2 & 145.7 & 11.9 \\
+Culiacán Rosales & Sinaloa & 161.8 & 12.1 & 166.0 & 12.1 \\
 \bottomrule
 \end{tabular}
 \end{table}

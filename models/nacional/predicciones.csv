@@ -1,291 +1,291 @@
 area,cve_loc,desde,hasta,km2_inicio,km2_nuevos,modelo,nom_loc,nom_ent,crecimiento_pct
-valle_de_mexico,090100001,2020,2030,69.979,0.924,unet_ampliado,Álvaro Obregón,Ciudad de México,1.321
-valle_de_mexico,090120001,2020,2030,93.534,1.706,unet_ampliado,Tlalpan,Ciudad de México,1.823
-valle_de_mexico,090140001,2020,2030,26.473,0.083,unet_ampliado,Benito Juárez,Ciudad de México,0.313
-valle_de_mexico,090060001,2020,2030,22.909,0.058,unet_ampliado,Iztacalco,Ciudad de México,0.251
-valle_de_mexico,090020001,2020,2030,33.279,0.05,unet_ampliado,Azcapotzalco,Ciudad de México,0.151
-valle_de_mexico,090170001,2020,2030,33.627,0.039,unet_ampliado,Venustiano Carranza,Ciudad de México,0.115
-valle_de_mexico,090110001,2020,2030,50.617,2.904,unet_ampliado,Tláhuac,Ciudad de México,5.738
-valle_de_mexico,090050001,2020,2030,77.945,0.203,unet_ampliado,Gustavo A. Madero,Ciudad de México,0.261
-valle_de_mexico,090160001,2020,2030,45.698,0.454,unet_ampliado,Miguel Hidalgo,Ciudad de México,0.995
-valle_de_mexico,090130001,2020,2030,90.856,4.075,unet_ampliado,Xochimilco,Ciudad de México,4.485
-valle_de_mexico,090040001,2020,2030,46.7,1.068,unet_ampliado,Cuajimalpa de Morelos,Ciudad de México,2.288
-valle_de_mexico,090080001,2020,2030,19.216,0.16,unet_ampliado,La Magdalena Contreras,Ciudad de México,0.834
-valle_de_mexico,090150001,2020,2030,32.133,0.144,unet_ampliado,Cuauhtémoc,Ciudad de México,0.448
-valle_de_mexico,090030001,2020,2030,53.096,0.523,unet_ampliado,Coyoacán,Ciudad de México,0.985
-valle_de_mexico,090070001,2020,2030,114.214,0.389,unet_ampliado,Iztapalapa,Ciudad de México,0.34
-valle_de_mexico,150020015,2020,2030,80.465,7.454,unet_ampliado,Tepexpan,México,9.263
-valle_de_mexico,150130001,2020,2030,81.535,1.934,unet_ampliado,Ciudad López Mateos,México,2.372
-valle_de_mexico,150200001,2020,2030,32.813,0.37,unet_ampliado,San Francisco Coacalco,México,1.127
-valle_de_mexico,150240001,2020,2030,38.971,1.736,unet_ampliado,Cuautitlán,México,4.455
-valle_de_mexico,150250001,2020,2030,55.278,6.206,unet_ampliado,Chalco de Díaz Covarrubias,México,11.226
-valle_de_mexico,150290001,2020,2030,36.322,3.663,unet_ampliado,Chicoloapan de Juárez,México,10.085
-valle_de_mexico,150310001,2020,2030,84.382,4.243,unet_ampliado,Chimalhuacán,México,5.028
-valle_de_mexico,150330001,2020,2030,147.581,4.536,unet_ampliado,Ecatepec de Morelos,México,3.074
-valle_de_mexico,150370071,2020,2030,35.588,1.804,unet_ampliado,Naucalpan de Juárez,México,5.071
-valle_de_mexico,150390001,2020,2030,63.392,4.703,unet_ampliado,Ixtapaluca,México,7.42
-valle_de_mexico,150570001,2020,2030,88.591,1.642,unet_ampliado,Naucalpan de Juárez,México,1.854
-valle_de_mexico,150580001,2020,2030,63.816,0.838,unet_ampliado,Ciudad Nezahualcóyotl,México,1.313
-valle_de_mexico,150600001,2020,2030,68.3,4.291,unet_ampliado,Ciudad Nicolás Romero,México,6.283
-valle_de_mexico,150810019,2020,2030,67.901,4.847,unet_ampliado,Ojo de Agua,México,7.139
-valle_de_mexico,151040001,2020,2030,69.611,0.208,unet_ampliado,Tlalnepantla,México,0.299
-valle_de_mexico,151090003,2020,2030,30.443,0.148,unet_ampliado,Buenavista,México,0.485
-valle_de_mexico,151090025,2020,2030,27.16,3.028,unet_ampliado,San Pablo de las Salinas,México,11.147
-valle_de_mexico,151210001,2020,2030,157.588,6.824,unet_ampliado,Cuautitlán Izcalli,México,4.33
-valle_de_mexico,151220001,2020,2030,39.732,0.897,unet_ampliado,Xico,México,2.258
-valle_de_mexico,090100001,2025,2035,70.037,0.868,unet_ampliado,Álvaro Obregón,Ciudad de México,1.239
-valle_de_mexico,090120001,2025,2035,93.745,1.954,unet_ampliado,Tlalpan,Ciudad de México,2.084
-valle_de_mexico,090140001,2025,2035,26.498,0.058,unet_ampliado,Benito Juárez,Ciudad de México,0.217
-valle_de_mexico,090060001,2025,2035,22.92,0.047,unet_ampliado,Iztacalco,Ciudad de México,0.204
-valle_de_mexico,090020001,2025,2035,33.292,0.038,unet_ampliado,Azcapotzalco,Ciudad de México,0.114
-valle_de_mexico,090170001,2025,2035,33.637,0.028,unet_ampliado,Venustiano Carranza,Ciudad de México,0.083
-valle_de_mexico,090110001,2025,2035,51.169,2.879,unet_ampliado,Tláhuac,Ciudad de México,5.627
-valle_de_mexico,090050001,2025,2035,78.03,0.158,unet_ampliado,Gustavo A. Madero,Ciudad de México,0.202
-valle_de_mexico,090160001,2025,2035,45.731,0.419,unet_ampliado,Miguel Hidalgo,Ciudad de México,0.917
-valle_de_mexico,090130001,2025,2035,91.276,4.286,unet_ampliado,Xochimilco,Ciudad de México,4.695
-valle_de_mexico,090040001,2025,2035,46.879,1.074,unet_ampliado,Cuajimalpa de Morelos,Ciudad de México,2.29
-valle_de_mexico,090080001,2025,2035,19.232,0.155,unet_ampliado,La Magdalena Contreras,Ciudad de México,0.805
-valle_de_mexico,090150001,2025,2035,32.178,0.114,unet_ampliado,Cuauhtémoc,Ciudad de México,0.355
-valle_de_mexico,090030001,2025,2035,53.167,0.455,unet_ampliado,Coyoacán,Ciudad de México,0.857
-valle_de_mexico,090070001,2025,2035,114.322,0.317,unet_ampliado,Iztapalapa,Ciudad de México,0.277
-valle_de_mexico,150020015,2025,2035,83.045,7.504,unet_ampliado,Tepexpan,México,9.036
-valle_de_mexico,150130001,2025,2035,82.013,2.062,unet_ampliado,Ciudad López Mateos,México,2.514
-valle_de_mexico,150200001,2025,2035,32.875,0.321,unet_ampliado,San Francisco Coacalco,México,0.977
-valle_de_mexico,150240001,2025,2035,39.619,1.603,unet_ampliado,Cuautitlán,México,4.046
-valle_de_mexico,150250001,2025,2035,59.071,6.797,unet_ampliado,Chalco de Díaz Covarrubias,México,11.506
-valle_de_mexico,150290001,2025,2035,38.2,3.596,unet_ampliado,Chicoloapan de Juárez,México,9.412
-valle_de_mexico,150310001,2025,2035,85.99,3.892,unet_ampliado,Chimalhuacán,México,4.527
-valle_de_mexico,150330001,2025,2035,150.414,4.687,unet_ampliado,Ecatepec de Morelos,México,3.116
-valle_de_mexico,150370071,2025,2035,35.809,1.894,unet_ampliado,Naucalpan de Juárez,México,5.291
-valle_de_mexico,150390001,2025,2035,64.573,4.617,unet_ampliado,Ixtapaluca,México,7.15
-valle_de_mexico,150570001,2025,2035,88.935,1.717,unet_ampliado,Naucalpan de Juárez,México,1.931
-valle_de_mexico,150580001,2025,2035,64.583,0.761,unet_ampliado,Ciudad Nezahualcóyotl,México,1.179
-valle_de_mexico,150600001,2025,2035,69.411,4.838,unet_ampliado,Ciudad Nicolás Romero,México,6.971
-valle_de_mexico,150810019,2025,2035,80.32,3.712,unet_ampliado,Ojo de Agua,México,4.622
-valle_de_mexico,151040001,2025,2035,69.63,0.199,unet_ampliado,Tlalnepantla,México,0.286
-valle_de_mexico,151090003,2025,2035,30.481,0.141,unet_ampliado,Buenavista,México,0.464
-valle_de_mexico,151090025,2025,2035,27.512,2.916,unet_ampliado,San Pablo de las Salinas,México,10.599
-valle_de_mexico,151210001,2025,2035,158.932,7.222,unet_ampliado,Cuautitlán Izcalli,México,4.544
-valle_de_mexico,151220001,2025,2035,40.441,0.823,unet_ampliado,Xico,México,2.034
-monterrey,190060001,2020,2030,133.452,23.529,unet_ampliado,Ciudad Apodaca,Nuevo León,17.631
-monterrey,190190001,2020,2030,48.725,0.246,unet_ampliado,San Pedro Garza García,Nuevo León,0.504
-monterrey,190390001,2020,2030,251.894,4.853,unet_ampliado,Monterrey,Nuevo León,1.927
-monterrey,190460001,2020,2030,59.527,0.021,unet_ampliado,San Nicolás de los Garza,Nuevo León,0.035
-monterrey,190480001,2020,2030,72.549,3.254,unet_ampliado,Ciudad Santa Catarina,Nuevo León,4.485
-monterrey,190180001,2020,2030,49.918,8.406,unet_ampliado,García,Nuevo León,16.839
-monterrey,190260001,2020,2030,106.296,4.922,unet_ampliado,Guadalupe,Nuevo León,4.631
-monterrey,190310001,2020,2030,74.299,18.579,unet_ampliado,Ciudad Benito Juárez,Nuevo León,25.005
-monterrey,190210001,2020,2030,127.497,19.558,unet_ampliado,Ciudad General Escobedo,Nuevo León,15.34
-monterrey,190060001,2025,2035,138.362,21.691,unet_ampliado,Ciudad Apodaca,Nuevo León,15.677
-monterrey,190190001,2025,2035,48.805,0.205,unet_ampliado,San Pedro Garza García,Nuevo León,0.42
-monterrey,190390001,2025,2035,253.623,5.162,unet_ampliado,Monterrey,Nuevo León,2.035
-monterrey,190460001,2025,2035,59.53,0.017,unet_ampliado,San Nicolás de los Garza,Nuevo León,0.029
-monterrey,190480001,2025,2035,74.094,3.204,unet_ampliado,Ciudad Santa Catarina,Nuevo León,4.324
-monterrey,190180001,2025,2035,51.844,9.428,unet_ampliado,García,Nuevo León,18.186
-monterrey,190260001,2025,2035,106.836,4.216,unet_ampliado,Guadalupe,Nuevo León,3.946
-monterrey,190310001,2025,2035,79.969,18.188,unet_ampliado,Ciudad Benito Juárez,Nuevo León,22.744
-monterrey,190210001,2025,2035,130.999,21.255,unet_ampliado,Ciudad General Escobedo,Nuevo León,16.226
-guadalajara,140390001,2020,2030,141.754,0.143,unet_ampliado,Guadalajara,Jalisco,0.101
-guadalajara,140970822,2020,2030,36.67,6.242,unet_ampliado,Hacienda Santa Fe,Jalisco,17.023
-guadalajara,140980001,2020,2030,142.936,14.774,unet_ampliado,Tlaquepaque,Jalisco,10.336
-guadalajara,141010001,2020,2030,78.28,7.844,unet_ampliado,Tonalá,Jalisco,10.02
-guadalajara,141200001,2020,2030,239.594,11.973,unet_ampliado,Zapopan,Jalisco,4.997
-guadalajara,140390001,2025,2035,141.818,0.13,unet_ampliado,Guadalajara,Jalisco,0.092
-guadalajara,140970822,2025,2035,37.889,5.873,unet_ampliado,Hacienda Santa Fe,Jalisco,15.502
-guadalajara,140980001,2025,2035,145.67,14.88,unet_ampliado,Tlaquepaque,Jalisco,10.215
-guadalajara,141010001,2025,2035,80.05,8.187,unet_ampliado,Tonalá,Jalisco,10.228
-guadalajara,141200001,2025,2035,242.412,11.905,unet_ampliado,Zapopan,Jalisco,4.911
-tijuana,020040001,2020,2030,273.775,21.65,unet_ampliado,Tijuana,Baja California,7.908
-tijuana,020050001,2020,2030,35.726,2.362,unet_ampliado,Playas de Rosarito,Baja California,6.613
-tijuana,020040001,2025,2035,289.393,21.776,unet_ampliado,Tijuana,Baja California,7.525
-tijuana,020050001,2025,2035,37.64,2.236,unet_ampliado,Playas de Rosarito,Baja California,5.942
-puebla,211400001,2020,2030,115.559,4.698,unet_ampliado,Cholula de Rivadavia,Puebla,4.065
-puebla,211140001,2020,2030,390.587,14.43,unet_ampliado,Heroica Puebla de Zaragoza,Puebla,3.694
-puebla,211400001,2025,2035,116.428,4.859,unet_ampliado,Cholula de Rivadavia,Puebla,4.173
-puebla,211140001,2025,2035,394.167,14.269,unet_ampliado,Heroica Puebla de Zaragoza,Puebla,3.62
-leon,110200001,2020,2030,267.083,31.127,unet_ampliado,León de los Aldama,Guanajuato,11.655
-leon,110200001,2025,2035,273.556,31.127,unet_ampliado,León de los Aldama,Guanajuato,11.379
-ciudad_juarez,080370001,2020,2030,353.74,8.905,unet_ampliado,Juárez,Chihuahua,2.517
-ciudad_juarez,080370001,2025,2035,358.114,8.905,unet_ampliado,Juárez,Chihuahua,2.487
-san_luis_potosi,240350001,2020,2030,49.349,7.358,unet_ampliado,Soledad de Graciano Sánchez,San Luis Potosí,14.911
-san_luis_potosi,240280001,2020,2030,216.375,22.321,unet_ampliado,San Luis Potosí,San Luis Potosí,10.316
-san_luis_potosi,240350001,2025,2035,49.98,7.171,unet_ampliado,Soledad de Graciano Sánchez,San Luis Potosí,14.348
-san_luis_potosi,240280001,2025,2035,218.915,22.508,unet_ampliado,San Luis Potosí,San Luis Potosí,10.282
-merida,310410001,2020,2030,35.927,4.04,unet_ampliado,Kanasín,Yucatán,11.245
-merida,310500001,2020,2030,299.826,35.707,unet_ampliado,Mérida,Yucatán,11.909
-merida,310410001,2025,2035,37.449,4.143,unet_ampliado,Kanasín,Yucatán,11.062
-merida,310500001,2025,2035,307.97,35.605,unet_ampliado,Mérida,Yucatán,11.561
-la_laguna,050350001,2020,2030,193.232,8.917,unet_ampliado,Torreón,Coahuila de Zaragoza,4.615
-la_laguna,100070001,2020,2030,89.314,6.476,unet_ampliado,Gómez Palacio,Durango,7.25
-la_laguna,050350001,2025,2035,196.016,9.341,unet_ampliado,Torreón,Coahuila de Zaragoza,4.765
-la_laguna,100070001,2025,2035,91.102,6.052,unet_ampliado,Gómez Palacio,Durango,6.643
-saltillo,050270001,2020,2030,65.901,5.162,unet_ampliado,Ramos Arizpe,Coahuila de Zaragoza,7.832
-saltillo,050300001,2020,2030,237.854,8.639,unet_ampliado,Saltillo,Coahuila de Zaragoza,3.632
-saltillo,050270001,2025,2035,67.797,5.212,unet_ampliado,Ramos Arizpe,Coahuila de Zaragoza,7.688
-saltillo,050300001,2025,2035,238.968,8.589,unet_ampliado,Saltillo,Coahuila de Zaragoza,3.594
-chihuahua,080190001,2020,2030,282.894,22.533,unet_ampliado,Chihuahua,Chihuahua,7.965
-chihuahua,080190001,2025,2035,289.85,22.533,unet_ampliado,Chihuahua,Chihuahua,7.774
-queretaro,220060001,2020,2030,51.812,9.007,unet_ampliado,El Pueblito,Querétaro,17.384
-queretaro,220140001,2020,2030,198.952,26.918,unet_ampliado,Santiago de Querétaro,Querétaro,13.53
-queretaro,220060001,2025,2035,53.211,9.154,unet_ampliado,El Pueblito,Querétaro,17.203
-queretaro,220140001,2025,2035,204.073,26.771,unet_ampliado,Santiago de Querétaro,Querétaro,13.119
-cancun,230050001,2020,2030,166.987,15.312,unet_ampliado,Cancún,Quintana Roo,9.169
-cancun,230050001,2025,2035,171.786,15.312,unet_ampliado,Cancún,Quintana Roo,8.913
-aguascalientes,010010001,2020,2030,182.586,19.527,unet_ampliado,Aguascalientes,Aguascalientes,10.695
-aguascalientes,010010001,2025,2035,187.609,19.527,unet_ampliado,Aguascalientes,Aguascalientes,10.409
-hermosillo,260300001,2020,2030,213.857,20.146,unet_ampliado,Hermosillo,Sonora,9.421
-hermosillo,260300001,2025,2035,218.377,20.146,unet_ampliado,Hermosillo,Sonora,9.226
-mexicali,020020001,2020,2030,185.233,21.663,unet_ampliado,Mexicali,Baja California,11.695
-mexicali,020020001,2025,2035,193.973,21.663,unet_ampliado,Mexicali,Baja California,11.168
-culiacan,250060001,2020,2030,161.785,12.149,unet_ampliado,Culiacán Rosales,Sinaloa,7.509
-culiacan,250060001,2025,2035,165.987,12.149,unet_ampliado,Culiacán Rosales,Sinaloa,7.319
-reynosa,280320001,2020,2030,186.315,12.455,unet_ampliado,Reynosa,Tamaulipas,6.685
-reynosa,280330001,2020,2030,37.391,2.041,unet_ampliado,Ciudad Río Bravo,Tamaulipas,5.459
-reynosa,280320001,2025,2035,189.56,12.516,unet_ampliado,Reynosa,Tamaulipas,6.603
-reynosa,280330001,2025,2035,37.775,1.98,unet_ampliado,Ciudad Río Bravo,Tamaulipas,5.242
-morelia,160530001,2020,2030,176.146,17.289,unet_ampliado,Morelia,Michoacán de Ocampo,9.815
-morelia,160530001,2025,2035,180.745,17.289,unet_ampliado,Morelia,Michoacán de Ocampo,9.565
-tampico,280030122,2020,2030,69.026,1.591,unet_ampliado,Miramar,Tamaulipas,2.305
-tampico,280090001,2020,2030,50.964,0.162,unet_ampliado,Ciudad Madero,Tamaulipas,0.318
-tampico,280380001,2020,2030,115.153,1.604,unet_ampliado,Tampico,Tamaulipas,1.393
-tampico,280030122,2025,2035,69.631,1.633,unet_ampliado,Miramar,Tamaulipas,2.345
-tampico,280090001,2025,2035,51.117,0.162,unet_ampliado,Ciudad Madero,Tamaulipas,0.317
-tampico,280380001,2025,2035,115.299,1.562,unet_ampliado,Tampico,Tamaulipas,1.355
-acapulco,120010001,2020,2030,159.443,7.248,unet_ampliado,Acapulco de Juárez,Guerrero,4.546
-acapulco,120010001,2025,2035,160.384,7.248,unet_ampliado,Acapulco de Juárez,Guerrero,4.519
-cuernavaca,170070001,2020,2030,91.554,1.981,unet_ampliado,Cuernavaca,Morelos,2.164
-cuernavaca,170110001,2020,2030,59.456,1.924,unet_ampliado,Jiutepec,Morelos,3.236
-cuernavaca,170180001,2020,2030,62.962,5.413,unet_ampliado,Temixco,Morelos,8.597
-cuernavaca,170070001,2025,2035,93.575,1.478,unet_ampliado,Cuernavaca,Morelos,1.579
-cuernavaca,170110001,2025,2035,59.901,1.975,unet_ampliado,Jiutepec,Morelos,3.296
-cuernavaca,170180001,2025,2035,63.623,5.865,unet_ampliado,Temixco,Morelos,9.219
-durango,100050001,2020,2030,125.858,16.726,unet_ampliado,Victoria de Durango,Durango,13.289
-durango,100050001,2025,2035,130.496,16.726,unet_ampliado,Victoria de Durango,Durango,12.817
-irapuato,110170001,2020,2030,110.513,13.971,unet_ampliado,Irapuato,Guanajuato,12.642
-irapuato,110270001,2020,2030,71.627,7.593,unet_ampliado,Salamanca,Guanajuato,10.601
-irapuato,110170001,2025,2035,112.27,13.636,unet_ampliado,Irapuato,Guanajuato,12.146
-irapuato,110270001,2025,2035,72.564,7.928,unet_ampliado,Salamanca,Guanajuato,10.926
-tuxtla_gutierrez,071010001,2020,2030,181.076,5.37,unet_ampliado,Tuxtla Gutiérrez,Chiapas,2.966
-tuxtla_gutierrez,071010001,2025,2035,182.662,5.37,unet_ampliado,Tuxtla Gutiérrez,Chiapas,2.94
-veracruz,300280037,2020,2030,30.504,3.615,unet_ampliado,Veracruz,Veracruz de Ignacio de la Llave,11.852
-veracruz,301930001,2020,2030,101.35,10.026,unet_ampliado,Veracruz,Veracruz de Ignacio de la Llave,9.892
-veracruz,300280037,2025,2035,30.725,3.627,unet_ampliado,Veracruz,Veracruz de Ignacio de la Llave,11.805
-veracruz,301930001,2025,2035,102.909,10.014,unet_ampliado,Veracruz,Veracruz de Ignacio de la Llave,9.731
-matamoros,280220001,2020,2030,131.543,6.058,unet_ampliado,Heroica Matamoros,Tamaulipas,4.605
-matamoros,280220001,2025,2035,134.133,6.058,unet_ampliado,Heroica Matamoros,Tamaulipas,4.516
-xalapa,300870001,2020,2030,94.866,4.135,unet_ampliado,Xalapa-Enríquez,Veracruz de Ignacio de la Llave,4.359
-xalapa,300870001,2025,2035,95.468,4.135,unet_ampliado,Xalapa-Enríquez,Veracruz de Ignacio de la Llave,4.332
-mazatlan,250120001,2020,2030,81.209,9.285,unet_ampliado,Mazatlán,Sinaloa,11.434
-mazatlan,250120001,2025,2035,83.344,9.285,unet_ampliado,Mazatlán,Sinaloa,11.141
-nuevo_laredo,280270001,2020,2030,141.009,4.565,unet_ampliado,Nuevo Laredo,Tamaulipas,3.237
-nuevo_laredo,280270001,2025,2035,143.059,4.565,unet_ampliado,Nuevo Laredo,Tamaulipas,3.191
-celaya,110070001,2020,2030,114.944,11.979,unet_ampliado,Celaya,Guanajuato,10.422
-celaya,110070001,2025,2035,116.954,11.979,unet_ampliado,Celaya,Guanajuato,10.242
-tepic,180170001,2020,2030,78.334,5.842,unet_ampliado,Tepic,Nayarit,7.458
-tepic,180170001,2025,2035,79.318,5.842,unet_ampliado,Tepic,Nayarit,7.365
-villahermosa,270040001,2020,2030,128.924,7.789,unet_ampliado,Villahermosa,Tabasco,6.041
-villahermosa,270040001,2025,2035,130.511,7.789,unet_ampliado,Villahermosa,Tabasco,5.968
-cabo_san_lucas,030080054,2020,2030,47.501,8.564,unet_ampliado,Cabo San Lucas,Baja California Sur,18.028
-cabo_san_lucas,030080001,2020,2030,45.901,11.191,unet_ampliado,San José del Cabo,Baja California Sur,24.38
-cabo_san_lucas,030080054,2025,2035,54.747,8.276,unet_ampliado,Cabo San Lucas,Baja California Sur,15.116
-cabo_san_lucas,030080001,2025,2035,48.791,11.479,unet_ampliado,San José del Cabo,Baja California Sur,23.526
-ciudad_victoria,280410001,2020,2030,84.424,5.476,unet_ampliado,Ciudad Victoria,Tamaulipas,6.486
-ciudad_victoria,280410001,2025,2035,85.837,5.476,unet_ampliado,Ciudad Victoria,Tamaulipas,6.379
-ensenada,020010001,2020,2030,82.538,6.131,unet_ampliado,Ensenada,Baja California,7.428
-ensenada,020010001,2025,2035,84.929,6.131,unet_ampliado,Ensenada,Baja California,7.219
-ciudad_obregon,260180001,2020,2030,85.086,6.995,unet_ampliado,Ciudad Obregón,Sonora,8.221
-ciudad_obregon,260180001,2025,2035,87.473,6.995,unet_ampliado,Ciudad Obregón,Sonora,7.997
-coatzacoalcos,300390001,2020,2030,80.962,2.883,unet_ampliado,Coatzacoalcos,Veracruz de Ignacio de la Llave,3.561
-coatzacoalcos,301080001,2020,2030,68.628,2.972,unet_ampliado,Minatitlán,Veracruz de Ignacio de la Llave,4.33
-coatzacoalcos,300390001,2025,2035,81.336,2.942,unet_ampliado,Coatzacoalcos,Veracruz de Ignacio de la Llave,3.617
-coatzacoalcos,301080001,2025,2035,69.006,2.912,unet_ampliado,Minatitlán,Veracruz de Ignacio de la Llave,4.221
-zacatecas_guadalupe,320170001,2020,2030,33.916,5.664,unet_ampliado,Guadalupe,Zacatecas,16.699
-zacatecas_guadalupe,320560001,2020,2030,33.591,5.4,unet_ampliado,Zacatecas,Zacatecas,16.076
-zacatecas_guadalupe,320170001,2025,2035,35.027,5.404,unet_ampliado,Guadalupe,Zacatecas,15.427
-zacatecas_guadalupe,320560001,2025,2035,34.581,5.66,unet_ampliado,Zacatecas,Zacatecas,16.368
-playa_del_carmen,230080001,2020,2030,57.017,10.35,unet_ampliado,Playa del Carmen,Quintana Roo,18.153
-playa_del_carmen,230080001,2025,2035,59.805,10.35,unet_ampliado,Playa del Carmen,Quintana Roo,17.306
-uruapan,161020001,2020,2030,64.316,2.06,unet_ampliado,Uruapan,Michoacán de Ocampo,3.203
-uruapan,161020001,2025,2035,65.27,2.06,unet_ampliado,Uruapan,Michoacán de Ocampo,3.156
-los_mochis,250010001,2020,2030,67.712,4.964,unet_ampliado,Los Mochis,Sinaloa,7.33
-los_mochis,250010001,2025,2035,69.121,4.964,unet_ampliado,Los Mochis,Sinaloa,7.181
-pachuca,130480001,2020,2030,150.674,10.243,unet_ampliado,Pachuca de Soto,Hidalgo,6.798
-pachuca,130480001,2025,2035,153.138,10.243,unet_ampliado,Pachuca de Soto,Hidalgo,6.689
-colima,060020001,2020,2030,51.549,3.974,unet_ampliado,Colima,Colima,7.708
-colima,060100001,2020,2030,32.376,2.571,unet_ampliado,Ciudad de Villa de Álvarez,Colima,7.942
-colima,060020001,2025,2035,52.464,4.045,unet_ampliado,Colima,Colima,7.709
-colima,060100001,2025,2035,33.136,2.5,unet_ampliado,Ciudad de Villa de Álvarez,Colima,7.545
-tehuacan,211560001,2020,2030,89.941,6.808,unet_ampliado,Tehuacán,Puebla,7.57
-tehuacan,211560001,2025,2035,91.651,6.808,unet_ampliado,Tehuacán,Puebla,7.429
-nogales,260430001,2020,2030,53.341,8.05,unet_ampliado,Heroica Nogales,Sonora,15.092
-nogales,260430001,2025,2035,53.879,8.05,unet_ampliado,Heroica Nogales,Sonora,14.942
-cordoba,300440001,2020,2030,66.874,3.579,unet_ampliado,Córdoba,Veracruz de Ignacio de la Llave,5.352
-cordoba,301180001,2020,2030,71.916,2.437,unet_ampliado,Orizaba,Veracruz de Ignacio de la Llave,3.389
-cordoba,300440001,2025,2035,67.212,3.633,unet_ampliado,Córdoba,Veracruz de Ignacio de la Llave,5.406
-cordoba,301180001,2025,2035,72.221,2.383,unet_ampliado,Orizaba,Veracruz de Ignacio de la Llave,3.3
-oaxaca,200670001,2020,2030,149.218,6.842,unet_ampliado,Oaxaca de Juárez,Oaxaca,4.585
-oaxaca,200670001,2025,2035,150.636,6.842,unet_ampliado,Oaxaca de Juárez,Oaxaca,4.542
-la_paz,030030001,2020,2030,86.692,12.306,unet_ampliado,La Paz,Baja California Sur,14.195
-la_paz,030030001,2025,2035,90.682,12.306,unet_ampliado,La Paz,Baja California Sur,13.57
-campeche,040020001,2020,2030,71.227,5.697,unet_ampliado,San Francisco de Campeche,Campeche,7.998
-campeche,040020001,2025,2035,71.807,5.697,unet_ampliado,San Francisco de Campeche,Campeche,7.934
-monclova,050180001,2020,2030,129.715,4.853,unet_ampliado,Monclova,Coahuila de Zaragoza,3.741
-monclova,050180001,2025,2035,130.951,4.853,unet_ampliado,Monclova,Coahuila de Zaragoza,3.706
-chilpancingo,120290001,2020,2030,45.181,2.856,unet_ampliado,Chilpancingo de los Bravo,Guerrero,6.321
-chilpancingo,120290001,2025,2035,46.071,2.856,unet_ampliado,Chilpancingo de los Bravo,Guerrero,6.198
-puerto_vallarta,140670001,2020,2030,68.963,3.83,unet_ampliado,Puerto Vallarta,Jalisco,5.553
-puerto_vallarta,140670001,2025,2035,69.754,3.83,unet_ampliado,Puerto Vallarta,Jalisco,5.49
-toluca,151060001,2020,2030,186.044,6.192,unet_ampliado,Toluca de Lerdo,México,3.328
-toluca,151060001,2025,2035,186.82,6.192,unet_ampliado,Toluca de Lerdo,México,3.314
-tapachula,070890001,2020,2030,61.151,4.375,unet_ampliado,Tapachula de Córdova y Ordóñez,Chiapas,7.154
-tapachula,070890001,2025,2035,62.002,4.375,unet_ampliado,Tapachula de Córdova y Ordóñez,Chiapas,7.056
-ciudad_del_carmen,040030001,2020,2030,37.943,2.195,unet_ampliado,Ciudad del Carmen,Campeche,5.785
-ciudad_del_carmen,040030001,2025,2035,38.054,2.195,unet_ampliado,Ciudad del Carmen,Campeche,5.768
-san_cristobal_de_las_casas,070780001,2020,2030,65.877,3.364,unet_ampliado,San Cristóbal de las Casas,Chiapas,5.107
-san_cristobal_de_las_casas,070780001,2025,2035,66.941,3.364,unet_ampliado,San Cristóbal de las Casas,Chiapas,5.026
-poza_rica,301310001,2020,2030,71.053,3.31,unet_ampliado,Poza Rica de Hidalgo,Veracruz de Ignacio de la Llave,4.659
-poza_rica,301310001,2025,2035,71.633,3.31,unet_ampliado,Poza Rica de Hidalgo,Veracruz de Ignacio de la Llave,4.621
-san_juan_del_rio,220160001,2020,2030,77.085,7.704,unet_ampliado,San Juan del Río,Querétaro,9.994
-san_juan_del_rio,220160001,2025,2035,78.431,7.704,unet_ampliado,San Juan del Río,Querétaro,9.823
-san_luis_rio_colorado,260550001,2020,2030,67.252,4.028,unet_ampliado,San Luis Río Colorado,Sonora,5.99
-san_luis_rio_colorado,260550001,2025,2035,68.656,4.028,unet_ampliado,San Luis Río Colorado,Sonora,5.867
-piedras_negras,050250001,2020,2030,80.31,4.804,unet_ampliado,Piedras Negras,Coahuila de Zaragoza,5.982
-piedras_negras,050250001,2025,2035,82.894,4.804,unet_ampliado,Piedras Negras,Coahuila de Zaragoza,5.796
-chetumal,230040001,2020,2030,45.483,3.505,unet_ampliado,Chetumal,Quintana Roo,7.705
-chetumal,230040001,2025,2035,45.915,3.505,unet_ampliado,Chetumal,Quintana Roo,7.633
-ciudad_acuna,050020001,2020,2030,52.8,2.318,unet_ampliado,Ciudad Acuña,Coahuila de Zaragoza,4.389
-ciudad_acuna,050020001,2025,2035,53.864,2.318,unet_ampliado,Ciudad Acuña,Coahuila de Zaragoza,4.302
-manzanillo,060070001,2020,2030,62.617,6.597,unet_ampliado,Manzanillo,Colima,10.536
-manzanillo,060070001,2025,2035,63.391,6.597,unet_ampliado,Manzanillo,Colima,10.407
-cuautla,170060001,2020,2030,95.432,7.373,unet_ampliado,Cuautla,Morelos,7.726
-cuautla,170060001,2025,2035,97.814,7.373,unet_ampliado,Cuautla,Morelos,7.538
-zamora,161080001,2020,2030,57.778,5.475,unet_ampliado,Zamora de Hidalgo,Michoacán de Ocampo,9.475
-zamora,161080001,2025,2035,59.498,5.475,unet_ampliado,Zamora de Hidalgo,Michoacán de Ocampo,9.201
-fresnillo,320100001,2020,2030,39.775,5.321,unet_ampliado,Fresnillo,Zacatecas,13.377
-fresnillo,320100001,2025,2035,40.519,5.321,unet_ampliado,Fresnillo,Zacatecas,13.132
-ciudad_valles,240130001,2020,2030,45.89,2.343,unet_ampliado,Ciudad Valles,San Luis Potosí,5.105
-ciudad_valles,240130001,2025,2035,46.276,2.343,unet_ampliado,Ciudad Valles,San Luis Potosí,5.062
-cuauhtemoc,080170001,2020,2030,65.713,5.94,unet_ampliado,Cuauhtémoc,Chihuahua,9.039
-cuauhtemoc,080170001,2025,2035,67.779,5.94,unet_ampliado,Cuauhtémoc,Chihuahua,8.764
-iguala,120350001,2020,2030,42.056,2.524,unet_ampliado,Iguala de la Independencia,Guerrero,6.001
-iguala,120350001,2025,2035,42.63,2.524,unet_ampliado,Iguala de la Independencia,Guerrero,5.92
-delicias,080210001,2020,2030,52.09,2.851,unet_ampliado,Delicias,Chihuahua,5.474
-delicias,080210001,2025,2035,53.261,2.851,unet_ampliado,Delicias,Chihuahua,5.353
-navojoa,260420001,2020,2030,47.472,4.494,unet_ampliado,Navojoa,Sonora,9.466
-navojoa,260420001,2025,2035,48.509,4.494,unet_ampliado,Navojoa,Sonora,9.264
-guaymas,260290001,2020,2030,49.874,2.552,unet_ampliado,Heroica Guaymas,Sonora,5.116
-guaymas,260290001,2025,2035,50.638,2.552,unet_ampliado,Heroica Guaymas,Sonora,5.039
-parral,080320001,2020,2030,32.925,2.684,unet_ampliado,Hidalgo del Parral,Chihuahua,8.151
-parral,080320001,2025,2035,33.761,2.684,unet_ampliado,Hidalgo del Parral,Chihuahua,7.949
-comitan,070190001,2020,2030,55.059,4.109,unet_ampliado,Comitán de Domínguez,Chiapas,7.464
-comitan,070190001,2025,2035,56.524,4.109,unet_ampliado,Comitán de Domínguez,Chiapas,7.27
-ciudad_guzman,140230001,2020,2030,30.931,4.226,unet_ampliado,Ciudad Guzmán,Jalisco,13.664
-ciudad_guzman,140230001,2025,2035,32.293,4.226,unet_ampliado,Ciudad Guzmán,Jalisco,13.088
-lagos_de_moreno,140530001,2020,2030,41.332,3.802,unet_ampliado,Lagos de Moreno,Jalisco,9.2
-lagos_de_moreno,140530001,2025,2035,42.032,3.802,unet_ampliado,Lagos de Moreno,Jalisco,9.047
-tulancingo,130770001,2020,2030,69.327,3.97,unet_ampliado,Tulancingo,Hidalgo,5.726
-tulancingo,130770001,2025,2035,70.308,3.97,unet_ampliado,Tulancingo,Hidalgo,5.646
-tuxtepec,201840001,2020,2030,50.218,1.243,unet_ampliado,San Juan Bautista Tuxtepec,Oaxaca,2.475
-tuxtepec,201840001,2025,2035,50.888,1.243,unet_ampliado,San Juan Bautista Tuxtepec,Oaxaca,2.442
-apatzingan,160060001,2020,2030,34.003,2.416,unet_ampliado,Apatzingán de la Constitución,Michoacán de Ocampo,7.104
-apatzingan,160060001,2025,2035,35.204,2.416,unet_ampliado,Apatzingán de la Constitución,Michoacán de Ocampo,6.862
+valle_de_mexico,090100001,2020,2030,69.979,1.438,unet_articulo,Álvaro Obregón,Ciudad de México,2.055
+valle_de_mexico,090120001,2020,2030,93.534,1.853,unet_articulo,Tlalpan,Ciudad de México,1.981
+valle_de_mexico,090140001,2020,2030,26.473,0.083,unet_articulo,Benito Juárez,Ciudad de México,0.313
+valle_de_mexico,090060001,2020,2030,22.909,0.058,unet_articulo,Iztacalco,Ciudad de México,0.251
+valle_de_mexico,090020001,2020,2030,33.279,0.05,unet_articulo,Azcapotzalco,Ciudad de México,0.151
+valle_de_mexico,090170001,2020,2030,33.627,0.039,unet_articulo,Venustiano Carranza,Ciudad de México,0.115
+valle_de_mexico,090110001,2020,2030,50.617,2.858,unet_articulo,Tláhuac,Ciudad de México,5.647
+valle_de_mexico,090050001,2020,2030,77.945,0.443,unet_articulo,Gustavo A. Madero,Ciudad de México,0.568
+valle_de_mexico,090160001,2020,2030,45.698,0.456,unet_articulo,Miguel Hidalgo,Ciudad de México,0.999
+valle_de_mexico,090130001,2020,2030,90.856,4.962,unet_articulo,Xochimilco,Ciudad de México,5.461
+valle_de_mexico,090040001,2020,2030,46.7,1.204,unet_articulo,Cuajimalpa de Morelos,Ciudad de México,2.579
+valle_de_mexico,090080001,2020,2030,19.216,0.19,unet_articulo,La Magdalena Contreras,Ciudad de México,0.988
+valle_de_mexico,090150001,2020,2030,32.133,0.192,unet_articulo,Cuauhtémoc,Ciudad de México,0.597
+valle_de_mexico,090030001,2020,2030,53.096,0.527,unet_articulo,Coyoacán,Ciudad de México,0.993
+valle_de_mexico,090070001,2020,2030,114.214,1.099,unet_articulo,Iztapalapa,Ciudad de México,0.962
+valle_de_mexico,150020015,2020,2030,80.465,6.142,unet_articulo,Tepexpan,México,7.634
+valle_de_mexico,150130001,2020,2030,81.535,1.969,unet_articulo,Ciudad López Mateos,México,2.415
+valle_de_mexico,150200001,2020,2030,32.813,0.407,unet_articulo,San Francisco Coacalco,México,1.24
+valle_de_mexico,150240001,2020,2030,38.971,1.904,unet_articulo,Cuautitlán,México,4.884
+valle_de_mexico,150250001,2020,2030,55.278,6.862,unet_articulo,Chalco de Díaz Covarrubias,México,12.415
+valle_de_mexico,150290001,2020,2030,36.322,3.867,unet_articulo,Chicoloapan de Juárez,México,10.647
+valle_de_mexico,150310001,2020,2030,84.382,3.585,unet_articulo,Chimalhuacán,México,4.248
+valle_de_mexico,150330001,2020,2030,147.581,3.293,unet_articulo,Ecatepec de Morelos,México,2.231
+valle_de_mexico,150370071,2020,2030,35.588,1.434,unet_articulo,Naucalpan de Juárez,México,4.029
+valle_de_mexico,150390001,2020,2030,63.392,5.177,unet_articulo,Ixtapaluca,México,8.166
+valle_de_mexico,150570001,2020,2030,88.591,1.458,unet_articulo,Naucalpan de Juárez,México,1.646
+valle_de_mexico,150580001,2020,2030,63.816,0.618,unet_articulo,Ciudad Nezahualcóyotl,México,0.969
+valle_de_mexico,150600001,2020,2030,68.3,4.218,unet_articulo,Ciudad Nicolás Romero,México,6.176
+valle_de_mexico,150810019,2020,2030,67.901,4.653,unet_articulo,Ojo de Agua,México,6.853
+valle_de_mexico,151040001,2020,2030,69.611,0.235,unet_articulo,Tlalnepantla,México,0.337
+valle_de_mexico,151090003,2020,2030,30.443,0.15,unet_articulo,Buenavista,México,0.494
+valle_de_mexico,151090025,2020,2030,27.16,3.18,unet_articulo,San Pablo de las Salinas,México,11.707
+valle_de_mexico,151210001,2020,2030,157.588,6.603,unet_articulo,Cuautitlán Izcalli,México,4.19
+valle_de_mexico,151220001,2020,2030,39.732,0.945,unet_articulo,Xico,México,2.378
+valle_de_mexico,090100001,2025,2035,70.037,1.408,unet_articulo,Álvaro Obregón,Ciudad de México,2.01
+valle_de_mexico,090120001,2025,2035,93.745,2.26,unet_articulo,Tlalpan,Ciudad de México,2.411
+valle_de_mexico,090140001,2025,2035,26.498,0.058,unet_articulo,Benito Juárez,Ciudad de México,0.217
+valle_de_mexico,090060001,2025,2035,22.92,0.047,unet_articulo,Iztacalco,Ciudad de México,0.204
+valle_de_mexico,090020001,2025,2035,33.292,0.038,unet_articulo,Azcapotzalco,Ciudad de México,0.114
+valle_de_mexico,090170001,2025,2035,33.637,0.028,unet_articulo,Venustiano Carranza,Ciudad de México,0.083
+valle_de_mexico,090110001,2025,2035,51.169,2.876,unet_articulo,Tláhuac,Ciudad de México,5.621
+valle_de_mexico,090050001,2025,2035,78.03,0.435,unet_articulo,Gustavo A. Madero,Ciudad de México,0.557
+valle_de_mexico,090160001,2025,2035,45.731,0.419,unet_articulo,Miguel Hidalgo,Ciudad de México,0.917
+valle_de_mexico,090130001,2025,2035,91.276,5.554,unet_articulo,Xochimilco,Ciudad de México,6.085
+valle_de_mexico,090040001,2025,2035,46.879,1.304,unet_articulo,Cuajimalpa de Morelos,Ciudad de México,2.782
+valle_de_mexico,090080001,2025,2035,19.232,0.186,unet_articulo,La Magdalena Contreras,Ciudad de México,0.969
+valle_de_mexico,090150001,2025,2035,32.178,0.147,unet_articulo,Cuauhtémoc,Ciudad de México,0.456
+valle_de_mexico,090030001,2025,2035,53.167,0.454,unet_articulo,Coyoacán,Ciudad de México,0.855
+valle_de_mexico,090070001,2025,2035,114.322,1.072,unet_articulo,Iztapalapa,Ciudad de México,0.938
+valle_de_mexico,150020015,2025,2035,83.045,6.352,unet_articulo,Tepexpan,México,7.649
+valle_de_mexico,150130001,2025,2035,82.013,2.02,unet_articulo,Ciudad López Mateos,México,2.463
+valle_de_mexico,150200001,2025,2035,32.875,0.338,unet_articulo,San Francisco Coacalco,México,1.029
+valle_de_mexico,150240001,2025,2035,39.619,1.631,unet_articulo,Cuautitlán,México,4.116
+valle_de_mexico,150250001,2025,2035,59.071,7.387,unet_articulo,Chalco de Díaz Covarrubias,México,12.506
+valle_de_mexico,150290001,2025,2035,38.2,3.858,unet_articulo,Chicoloapan de Juárez,México,10.1
+valle_de_mexico,150310001,2025,2035,85.99,3.2,unet_articulo,Chimalhuacán,México,3.722
+valle_de_mexico,150330001,2025,2035,150.414,3.127,unet_articulo,Ecatepec de Morelos,México,2.079
+valle_de_mexico,150370071,2025,2035,35.809,1.519,unet_articulo,Naucalpan de Juárez,México,4.242
+valle_de_mexico,150390001,2025,2035,64.573,4.905,unet_articulo,Ixtapaluca,México,7.596
+valle_de_mexico,150570001,2025,2035,88.935,1.498,unet_articulo,Naucalpan de Juárez,México,1.685
+valle_de_mexico,150580001,2025,2035,64.583,0.443,unet_articulo,Ciudad Nezahualcóyotl,México,0.686
+valle_de_mexico,150600001,2025,2035,69.411,5.036,unet_articulo,Ciudad Nicolás Romero,México,7.256
+valle_de_mexico,150810019,2025,2035,80.32,3.588,unet_articulo,Ojo de Agua,México,4.467
+valle_de_mexico,151040001,2025,2035,69.63,0.223,unet_articulo,Tlalnepantla,México,0.321
+valle_de_mexico,151090003,2025,2035,30.481,0.134,unet_articulo,Buenavista,México,0.44
+valle_de_mexico,151090025,2025,2035,27.512,2.988,unet_articulo,San Pablo de las Salinas,México,10.861
+valle_de_mexico,151210001,2025,2035,158.932,6.771,unet_articulo,Cuautitlán Izcalli,México,4.26
+valle_de_mexico,151220001,2025,2035,40.441,0.848,unet_articulo,Xico,México,2.096
+monterrey,190060001,2020,2030,133.452,23.306,unet_articulo,Ciudad Apodaca,Nuevo León,17.464
+monterrey,190190001,2020,2030,48.725,0.238,unet_articulo,San Pedro Garza García,Nuevo León,0.488
+monterrey,190390001,2020,2030,251.894,4.836,unet_articulo,Monterrey,Nuevo León,1.92
+monterrey,190460001,2020,2030,59.527,0.021,unet_articulo,San Nicolás de los Garza,Nuevo León,0.035
+monterrey,190480001,2020,2030,72.549,3.791,unet_articulo,Ciudad Santa Catarina,Nuevo León,5.225
+monterrey,190180001,2020,2030,49.918,8.929,unet_articulo,García,Nuevo León,17.887
+monterrey,190260001,2020,2030,106.296,4.67,unet_articulo,Guadalupe,Nuevo León,4.393
+monterrey,190310001,2020,2030,74.299,17.732,unet_articulo,Ciudad Benito Juárez,Nuevo León,23.866
+monterrey,190210001,2020,2030,127.497,19.844,unet_articulo,Ciudad General Escobedo,Nuevo León,15.564
+monterrey,190060001,2025,2035,138.362,21.092,unet_articulo,Ciudad Apodaca,Nuevo León,15.244
+monterrey,190190001,2025,2035,48.805,0.212,unet_articulo,San Pedro Garza García,Nuevo León,0.435
+monterrey,190390001,2025,2035,253.623,5.1,unet_articulo,Monterrey,Nuevo León,2.011
+monterrey,190460001,2025,2035,59.53,0.017,unet_articulo,San Nicolás de los Garza,Nuevo León,0.029
+monterrey,190480001,2025,2035,74.094,3.582,unet_articulo,Ciudad Santa Catarina,Nuevo León,4.834
+monterrey,190180001,2025,2035,51.844,10.647,unet_articulo,García,Nuevo León,20.537
+monterrey,190260001,2025,2035,106.836,3.665,unet_articulo,Guadalupe,Nuevo León,3.43
+monterrey,190310001,2025,2035,79.969,18.317,unet_articulo,Ciudad Benito Juárez,Nuevo León,22.905
+monterrey,190210001,2025,2035,130.999,20.733,unet_articulo,Ciudad General Escobedo,Nuevo León,15.827
+guadalajara,140390001,2020,2030,141.754,0.172,unet_articulo,Guadalajara,Jalisco,0.121
+guadalajara,140970822,2020,2030,36.67,9.589,unet_articulo,Hacienda Santa Fe,Jalisco,26.149
+guadalajara,140980001,2020,2030,142.936,12.192,unet_articulo,Tlaquepaque,Jalisco,8.53
+guadalajara,141010001,2020,2030,78.28,9.13,unet_articulo,Tonalá,Jalisco,11.664
+guadalajara,141200001,2020,2030,239.594,9.893,unet_articulo,Zapopan,Jalisco,4.129
+guadalajara,140390001,2025,2035,141.818,0.156,unet_articulo,Guadalajara,Jalisco,0.11
+guadalajara,140970822,2025,2035,37.889,9.445,unet_articulo,Hacienda Santa Fe,Jalisco,24.927
+guadalajara,140980001,2025,2035,145.67,11.929,unet_articulo,Tlaquepaque,Jalisco,8.189
+guadalajara,141010001,2025,2035,80.05,9.608,unet_articulo,Tonalá,Jalisco,12.002
+guadalajara,141200001,2025,2035,242.412,9.84,unet_articulo,Zapopan,Jalisco,4.059
+tijuana,020040001,2020,2030,273.775,21.972,unet_articulo,Tijuana,Baja California,8.025
+tijuana,020050001,2020,2030,35.726,2.041,unet_articulo,Playas de Rosarito,Baja California,5.713
+tijuana,020040001,2025,2035,289.393,22.047,unet_articulo,Tijuana,Baja California,7.618
+tijuana,020050001,2025,2035,37.64,1.966,unet_articulo,Playas de Rosarito,Baja California,5.222
+puebla,211400001,2020,2030,115.559,4.264,unet_articulo,Cholula de Rivadavia,Puebla,3.69
+puebla,211140001,2020,2030,390.587,14.864,unet_articulo,Heroica Puebla de Zaragoza,Puebla,3.805
+puebla,211400001,2025,2035,116.428,4.514,unet_articulo,Cholula de Rivadavia,Puebla,3.877
+puebla,211140001,2025,2035,394.167,14.613,unet_articulo,Heroica Puebla de Zaragoza,Puebla,3.707
+leon,110200001,2020,2030,267.083,31.127,unet_articulo,León de los Aldama,Guanajuato,11.655
+leon,110200001,2025,2035,273.556,31.127,unet_articulo,León de los Aldama,Guanajuato,11.379
+ciudad_juarez,080370001,2020,2030,353.74,8.905,unet_articulo,Juárez,Chihuahua,2.517
+ciudad_juarez,080370001,2025,2035,358.114,8.905,unet_articulo,Juárez,Chihuahua,2.487
+san_luis_potosi,240350001,2020,2030,49.349,7.344,unet_articulo,Soledad de Graciano Sánchez,San Luis Potosí,14.882
+san_luis_potosi,240280001,2020,2030,216.375,22.335,unet_articulo,San Luis Potosí,San Luis Potosí,10.322
+san_luis_potosi,240350001,2025,2035,49.98,6.958,unet_articulo,Soledad de Graciano Sánchez,San Luis Potosí,13.921
+san_luis_potosi,240280001,2025,2035,218.915,22.721,unet_articulo,San Luis Potosí,San Luis Potosí,10.379
+merida,310410001,2020,2030,35.927,3.801,unet_articulo,Kanasín,Yucatán,10.579
+merida,310500001,2020,2030,299.826,35.947,unet_articulo,Mérida,Yucatán,11.989
+merida,310410001,2025,2035,37.449,3.875,unet_articulo,Kanasín,Yucatán,10.348
+merida,310500001,2025,2035,307.97,35.872,unet_articulo,Mérida,Yucatán,11.648
+la_laguna,050350001,2020,2030,193.232,8.244,unet_articulo,Torreón,Coahuila de Zaragoza,4.266
+la_laguna,100070001,2020,2030,89.314,7.149,unet_articulo,Gómez Palacio,Durango,8.004
+la_laguna,050350001,2025,2035,196.016,8.952,unet_articulo,Torreón,Coahuila de Zaragoza,4.567
+la_laguna,100070001,2025,2035,91.102,6.44,unet_articulo,Gómez Palacio,Durango,7.069
+saltillo,050270001,2020,2030,65.901,5.428,unet_articulo,Ramos Arizpe,Coahuila de Zaragoza,8.236
+saltillo,050300001,2020,2030,237.854,8.373,unet_articulo,Saltillo,Coahuila de Zaragoza,3.52
+saltillo,050270001,2025,2035,67.797,5.749,unet_articulo,Ramos Arizpe,Coahuila de Zaragoza,8.48
+saltillo,050300001,2025,2035,238.968,8.051,unet_articulo,Saltillo,Coahuila de Zaragoza,3.369
+chihuahua,080190001,2020,2030,282.894,22.533,unet_articulo,Chihuahua,Chihuahua,7.965
+chihuahua,080190001,2025,2035,289.85,22.533,unet_articulo,Chihuahua,Chihuahua,7.774
+queretaro,220060001,2020,2030,51.812,9.258,unet_articulo,El Pueblito,Querétaro,17.869
+queretaro,220140001,2020,2030,198.952,26.667,unet_articulo,Santiago de Querétaro,Querétaro,13.404
+queretaro,220060001,2025,2035,53.211,9.682,unet_articulo,El Pueblito,Querétaro,18.196
+queretaro,220140001,2025,2035,204.073,26.243,unet_articulo,Santiago de Querétaro,Querétaro,12.86
+cancun,230050001,2020,2030,166.987,15.312,unet_articulo,Cancún,Quintana Roo,9.169
+cancun,230050001,2025,2035,171.786,15.312,unet_articulo,Cancún,Quintana Roo,8.913
+aguascalientes,010010001,2020,2030,182.586,19.527,unet_articulo,Aguascalientes,Aguascalientes,10.695
+aguascalientes,010010001,2025,2035,187.609,19.527,unet_articulo,Aguascalientes,Aguascalientes,10.409
+hermosillo,260300001,2020,2030,213.857,20.146,unet_articulo,Hermosillo,Sonora,9.421
+hermosillo,260300001,2025,2035,218.377,20.146,unet_articulo,Hermosillo,Sonora,9.226
+mexicali,020020001,2020,2030,185.233,21.663,unet_articulo,Mexicali,Baja California,11.695
+mexicali,020020001,2025,2035,193.973,21.663,unet_articulo,Mexicali,Baja California,11.168
+culiacan,250060001,2020,2030,161.785,12.149,unet_articulo,Culiacán Rosales,Sinaloa,7.509
+culiacan,250060001,2025,2035,165.987,12.149,unet_articulo,Culiacán Rosales,Sinaloa,7.319
+reynosa,280320001,2020,2030,186.315,11.931,unet_articulo,Reynosa,Tamaulipas,6.404
+reynosa,280330001,2020,2030,37.391,2.565,unet_articulo,Ciudad Río Bravo,Tamaulipas,6.86
+reynosa,280320001,2025,2035,189.56,12.038,unet_articulo,Reynosa,Tamaulipas,6.351
+reynosa,280330001,2025,2035,37.775,2.458,unet_articulo,Ciudad Río Bravo,Tamaulipas,6.507
+morelia,160530001,2020,2030,176.146,17.289,unet_articulo,Morelia,Michoacán de Ocampo,9.815
+morelia,160530001,2025,2035,180.745,17.289,unet_articulo,Morelia,Michoacán de Ocampo,9.565
+tampico,280030122,2020,2030,69.026,1.642,unet_articulo,Miramar,Tamaulipas,2.38
+tampico,280090001,2020,2030,50.964,0.239,unet_articulo,Ciudad Madero,Tamaulipas,0.47
+tampico,280380001,2020,2030,115.153,1.475,unet_articulo,Tampico,Tamaulipas,1.281
+tampico,280030122,2025,2035,69.631,1.64,unet_articulo,Miramar,Tamaulipas,2.355
+tampico,280090001,2025,2035,51.117,0.258,unet_articulo,Ciudad Madero,Tamaulipas,0.505
+tampico,280380001,2025,2035,115.299,1.459,unet_articulo,Tampico,Tamaulipas,1.265
+acapulco,120010001,2020,2030,159.443,7.248,unet_articulo,Acapulco de Juárez,Guerrero,4.546
+acapulco,120010001,2025,2035,160.384,7.248,unet_articulo,Acapulco de Juárez,Guerrero,4.519
+cuernavaca,170070001,2020,2030,91.554,2.167,unet_articulo,Cuernavaca,Morelos,2.367
+cuernavaca,170110001,2020,2030,59.456,1.895,unet_articulo,Jiutepec,Morelos,3.188
+cuernavaca,170180001,2020,2030,62.962,5.255,unet_articulo,Temixco,Morelos,8.346
+cuernavaca,170070001,2025,2035,93.575,1.647,unet_articulo,Cuernavaca,Morelos,1.76
+cuernavaca,170110001,2025,2035,59.901,1.982,unet_articulo,Jiutepec,Morelos,3.308
+cuernavaca,170180001,2025,2035,63.623,5.689,unet_articulo,Temixco,Morelos,8.942
+durango,100050001,2020,2030,125.858,16.726,unet_articulo,Victoria de Durango,Durango,13.289
+durango,100050001,2025,2035,130.496,16.726,unet_articulo,Victoria de Durango,Durango,12.817
+irapuato,110170001,2020,2030,110.513,13.939,unet_articulo,Irapuato,Guanajuato,12.613
+irapuato,110270001,2020,2030,71.627,7.625,unet_articulo,Salamanca,Guanajuato,10.645
+irapuato,110170001,2025,2035,112.27,13.365,unet_articulo,Irapuato,Guanajuato,11.904
+irapuato,110270001,2025,2035,72.564,8.199,unet_articulo,Salamanca,Guanajuato,11.299
+tuxtla_gutierrez,071010001,2020,2030,181.076,5.37,unet_articulo,Tuxtla Gutiérrez,Chiapas,2.966
+tuxtla_gutierrez,071010001,2025,2035,182.662,5.37,unet_articulo,Tuxtla Gutiérrez,Chiapas,2.94
+veracruz,300280037,2020,2030,30.504,3.534,unet_articulo,Veracruz,Veracruz de Ignacio de la Llave,11.586
+veracruz,301930001,2020,2030,101.35,10.107,unet_articulo,Veracruz,Veracruz de Ignacio de la Llave,9.972
+veracruz,300280037,2025,2035,30.725,3.749,unet_articulo,Veracruz,Veracruz de Ignacio de la Llave,12.203
+veracruz,301930001,2025,2035,102.909,9.892,unet_articulo,Veracruz,Veracruz de Ignacio de la Llave,9.612
+matamoros,280220001,2020,2030,131.543,6.058,unet_articulo,Heroica Matamoros,Tamaulipas,4.605
+matamoros,280220001,2025,2035,134.133,6.058,unet_articulo,Heroica Matamoros,Tamaulipas,4.516
+xalapa,300870001,2020,2030,94.866,4.135,unet_articulo,Xalapa-Enríquez,Veracruz de Ignacio de la Llave,4.359
+xalapa,300870001,2025,2035,95.468,4.135,unet_articulo,Xalapa-Enríquez,Veracruz de Ignacio de la Llave,4.332
+mazatlan,250120001,2020,2030,81.209,9.285,unet_articulo,Mazatlán,Sinaloa,11.434
+mazatlan,250120001,2025,2035,83.344,9.285,unet_articulo,Mazatlán,Sinaloa,11.141
+nuevo_laredo,280270001,2020,2030,141.009,4.565,unet_articulo,Nuevo Laredo,Tamaulipas,3.237
+nuevo_laredo,280270001,2025,2035,143.059,4.565,unet_articulo,Nuevo Laredo,Tamaulipas,3.191
+celaya,110070001,2020,2030,114.944,11.979,unet_articulo,Celaya,Guanajuato,10.422
+celaya,110070001,2025,2035,116.954,11.979,unet_articulo,Celaya,Guanajuato,10.242
+tepic,180170001,2020,2030,78.334,5.842,unet_articulo,Tepic,Nayarit,7.458
+tepic,180170001,2025,2035,79.318,5.842,unet_articulo,Tepic,Nayarit,7.365
+villahermosa,270040001,2020,2030,128.924,7.789,unet_articulo,Villahermosa,Tabasco,6.041
+villahermosa,270040001,2025,2035,130.511,7.789,unet_articulo,Villahermosa,Tabasco,5.968
+cabo_san_lucas,030080054,2020,2030,47.501,9.986,unet_articulo,Cabo San Lucas,Baja California Sur,21.024
+cabo_san_lucas,030080001,2020,2030,45.901,9.768,unet_articulo,San José del Cabo,Baja California Sur,21.28
+cabo_san_lucas,030080054,2025,2035,54.747,11.247,unet_articulo,Cabo San Lucas,Baja California Sur,20.544
+cabo_san_lucas,030080001,2025,2035,48.791,8.507,unet_articulo,San José del Cabo,Baja California Sur,17.435
+ciudad_victoria,280410001,2020,2030,84.424,5.476,unet_articulo,Ciudad Victoria,Tamaulipas,6.486
+ciudad_victoria,280410001,2025,2035,85.837,5.476,unet_articulo,Ciudad Victoria,Tamaulipas,6.379
+ensenada,020010001,2020,2030,82.538,6.131,unet_articulo,Ensenada,Baja California,7.428
+ensenada,020010001,2025,2035,84.929,6.131,unet_articulo,Ensenada,Baja California,7.219
+ciudad_obregon,260180001,2020,2030,85.086,6.995,unet_articulo,Ciudad Obregón,Sonora,8.221
+ciudad_obregon,260180001,2025,2035,87.473,6.995,unet_articulo,Ciudad Obregón,Sonora,7.997
+coatzacoalcos,300390001,2020,2030,80.962,3.151,unet_articulo,Coatzacoalcos,Veracruz de Ignacio de la Llave,3.892
+coatzacoalcos,301080001,2020,2030,68.628,2.704,unet_articulo,Minatitlán,Veracruz de Ignacio de la Llave,3.94
+coatzacoalcos,300390001,2025,2035,81.336,3.193,unet_articulo,Coatzacoalcos,Veracruz de Ignacio de la Llave,3.926
+coatzacoalcos,301080001,2025,2035,69.006,2.661,unet_articulo,Minatitlán,Veracruz de Ignacio de la Llave,3.857
+zacatecas_guadalupe,320170001,2020,2030,33.916,5.923,unet_articulo,Guadalupe,Zacatecas,17.464
+zacatecas_guadalupe,320560001,2020,2030,33.591,5.141,unet_articulo,Zacatecas,Zacatecas,15.304
+zacatecas_guadalupe,320170001,2025,2035,35.027,5.854,unet_articulo,Guadalupe,Zacatecas,16.714
+zacatecas_guadalupe,320560001,2025,2035,34.581,5.209,unet_articulo,Zacatecas,Zacatecas,15.064
+playa_del_carmen,230080001,2020,2030,57.017,10.35,unet_articulo,Playa del Carmen,Quintana Roo,18.153
+playa_del_carmen,230080001,2025,2035,59.805,10.35,unet_articulo,Playa del Carmen,Quintana Roo,17.306
+uruapan,161020001,2020,2030,64.316,2.06,unet_articulo,Uruapan,Michoacán de Ocampo,3.203
+uruapan,161020001,2025,2035,65.27,2.06,unet_articulo,Uruapan,Michoacán de Ocampo,3.156
+los_mochis,250010001,2020,2030,67.712,4.964,unet_articulo,Los Mochis,Sinaloa,7.33
+los_mochis,250010001,2025,2035,69.121,4.964,unet_articulo,Los Mochis,Sinaloa,7.181
+pachuca,130480001,2020,2030,150.674,10.243,unet_articulo,Pachuca de Soto,Hidalgo,6.798
+pachuca,130480001,2025,2035,153.138,10.243,unet_articulo,Pachuca de Soto,Hidalgo,6.689
+colima,060020001,2020,2030,51.549,3.916,unet_articulo,Colima,Colima,7.596
+colima,060100001,2020,2030,32.376,2.629,unet_articulo,Ciudad de Villa de Álvarez,Colima,8.12
+colima,060020001,2025,2035,52.464,3.974,unet_articulo,Colima,Colima,7.574
+colima,060100001,2025,2035,33.136,2.571,unet_articulo,Ciudad de Villa de Álvarez,Colima,7.76
+tehuacan,211560001,2020,2030,89.941,6.808,unet_articulo,Tehuacán,Puebla,7.57
+tehuacan,211560001,2025,2035,91.651,6.808,unet_articulo,Tehuacán,Puebla,7.429
+nogales,260430001,2020,2030,53.341,8.05,unet_articulo,Heroica Nogales,Sonora,15.092
+nogales,260430001,2025,2035,53.879,8.05,unet_articulo,Heroica Nogales,Sonora,14.942
+cordoba,300440001,2020,2030,66.874,3.517,unet_articulo,Córdoba,Veracruz de Ignacio de la Llave,5.259
+cordoba,301180001,2020,2030,71.916,2.499,unet_articulo,Orizaba,Veracruz de Ignacio de la Llave,3.475
+cordoba,300440001,2025,2035,67.212,3.58,unet_articulo,Córdoba,Veracruz de Ignacio de la Llave,5.327
+cordoba,301180001,2025,2035,72.221,2.436,unet_articulo,Orizaba,Veracruz de Ignacio de la Llave,3.373
+oaxaca,200670001,2020,2030,149.218,6.842,unet_articulo,Oaxaca de Juárez,Oaxaca,4.585
+oaxaca,200670001,2025,2035,150.636,6.842,unet_articulo,Oaxaca de Juárez,Oaxaca,4.542
+la_paz,030030001,2020,2030,86.692,12.306,unet_articulo,La Paz,Baja California Sur,14.195
+la_paz,030030001,2025,2035,90.682,12.306,unet_articulo,La Paz,Baja California Sur,13.57
+campeche,040020001,2020,2030,71.227,5.697,unet_articulo,San Francisco de Campeche,Campeche,7.998
+campeche,040020001,2025,2035,71.807,5.697,unet_articulo,San Francisco de Campeche,Campeche,7.934
+monclova,050180001,2020,2030,129.715,4.853,unet_articulo,Monclova,Coahuila de Zaragoza,3.741
+monclova,050180001,2025,2035,130.951,4.853,unet_articulo,Monclova,Coahuila de Zaragoza,3.706
+chilpancingo,120290001,2020,2030,45.181,2.856,unet_articulo,Chilpancingo de los Bravo,Guerrero,6.321
+chilpancingo,120290001,2025,2035,46.071,2.856,unet_articulo,Chilpancingo de los Bravo,Guerrero,6.198
+puerto_vallarta,140670001,2020,2030,68.963,3.83,unet_articulo,Puerto Vallarta,Jalisco,5.553
+puerto_vallarta,140670001,2025,2035,69.754,3.83,unet_articulo,Puerto Vallarta,Jalisco,5.49
+toluca,151060001,2020,2030,186.044,6.192,unet_articulo,Toluca de Lerdo,México,3.328
+toluca,151060001,2025,2035,186.82,6.192,unet_articulo,Toluca de Lerdo,México,3.314
+tapachula,070890001,2020,2030,61.151,4.375,unet_articulo,Tapachula de Córdova y Ordóñez,Chiapas,7.154
+tapachula,070890001,2025,2035,62.002,4.375,unet_articulo,Tapachula de Córdova y Ordóñez,Chiapas,7.056
+ciudad_del_carmen,040030001,2020,2030,37.943,2.195,unet_articulo,Ciudad del Carmen,Campeche,5.785
+ciudad_del_carmen,040030001,2025,2035,38.054,2.195,unet_articulo,Ciudad del Carmen,Campeche,5.768
+san_cristobal_de_las_casas,070780001,2020,2030,65.877,3.364,unet_articulo,San Cristóbal de las Casas,Chiapas,5.107
+san_cristobal_de_las_casas,070780001,2025,2035,66.941,3.364,unet_articulo,San Cristóbal de las Casas,Chiapas,5.026
+poza_rica,301310001,2020,2030,71.053,3.31,unet_articulo,Poza Rica de Hidalgo,Veracruz de Ignacio de la Llave,4.659
+poza_rica,301310001,2025,2035,71.633,3.31,unet_articulo,Poza Rica de Hidalgo,Veracruz de Ignacio de la Llave,4.621
+san_juan_del_rio,220160001,2020,2030,77.085,7.704,unet_articulo,San Juan del Río,Querétaro,9.994
+san_juan_del_rio,220160001,2025,2035,78.431,7.704,unet_articulo,San Juan del Río,Querétaro,9.823
+san_luis_rio_colorado,260550001,2020,2030,67.252,4.028,unet_articulo,San Luis Río Colorado,Sonora,5.99
+san_luis_rio_colorado,260550001,2025,2035,68.656,4.028,unet_articulo,San Luis Río Colorado,Sonora,5.867
+piedras_negras,050250001,2020,2030,80.31,4.804,unet_articulo,Piedras Negras,Coahuila de Zaragoza,5.982
+piedras_negras,050250001,2025,2035,82.894,4.804,unet_articulo,Piedras Negras,Coahuila de Zaragoza,5.796
+chetumal,230040001,2020,2030,45.483,3.505,unet_articulo,Chetumal,Quintana Roo,7.705
+chetumal,230040001,2025,2035,45.915,3.505,unet_articulo,Chetumal,Quintana Roo,7.633
+ciudad_acuna,050020001,2020,2030,52.8,2.318,unet_articulo,Ciudad Acuña,Coahuila de Zaragoza,4.389
+ciudad_acuna,050020001,2025,2035,53.864,2.318,unet_articulo,Ciudad Acuña,Coahuila de Zaragoza,4.302
+manzanillo,060070001,2020,2030,62.617,6.597,unet_articulo,Manzanillo,Colima,10.536
+manzanillo,060070001,2025,2035,63.391,6.597,unet_articulo,Manzanillo,Colima,10.407
+cuautla,170060001,2020,2030,95.432,7.373,unet_articulo,Cuautla,Morelos,7.726
+cuautla,170060001,2025,2035,97.814,7.373,unet_articulo,Cuautla,Morelos,7.538
+zamora,161080001,2020,2030,57.778,5.475,unet_articulo,Zamora de Hidalgo,Michoacán de Ocampo,9.475
+zamora,161080001,2025,2035,59.498,5.475,unet_articulo,Zamora de Hidalgo,Michoacán de Ocampo,9.201
+fresnillo,320100001,2020,2030,39.775,5.321,unet_articulo,Fresnillo,Zacatecas,13.377
+fresnillo,320100001,2025,2035,40.519,5.321,unet_articulo,Fresnillo,Zacatecas,13.132
+ciudad_valles,240130001,2020,2030,45.89,2.343,unet_articulo,Ciudad Valles,San Luis Potosí,5.105
+ciudad_valles,240130001,2025,2035,46.276,2.343,unet_articulo,Ciudad Valles,San Luis Potosí,5.062
+cuauhtemoc,080170001,2020,2030,65.713,5.94,unet_articulo,Cuauhtémoc,Chihuahua,9.039
+cuauhtemoc,080170001,2025,2035,67.779,5.94,unet_articulo,Cuauhtémoc,Chihuahua,8.764
+iguala,120350001,2020,2030,42.056,2.524,unet_articulo,Iguala de la Independencia,Guerrero,6.001
+iguala,120350001,2025,2035,42.63,2.524,unet_articulo,Iguala de la Independencia,Guerrero,5.92
+delicias,080210001,2020,2030,52.09,2.851,unet_articulo,Delicias,Chihuahua,5.474
+delicias,080210001,2025,2035,53.261,2.851,unet_articulo,Delicias,Chihuahua,5.353
+navojoa,260420001,2020,2030,47.472,4.494,unet_articulo,Navojoa,Sonora,9.466
+navojoa,260420001,2025,2035,48.509,4.494,unet_articulo,Navojoa,Sonora,9.264
+guaymas,260290001,2020,2030,49.874,2.552,unet_articulo,Heroica Guaymas,Sonora,5.116
+guaymas,260290001,2025,2035,50.638,2.552,unet_articulo,Heroica Guaymas,Sonora,5.039
+parral,080320001,2020,2030,32.925,2.684,unet_articulo,Hidalgo del Parral,Chihuahua,8.151
+parral,080320001,2025,2035,33.761,2.684,unet_articulo,Hidalgo del Parral,Chihuahua,7.949
+comitan,070190001,2020,2030,55.059,4.109,unet_articulo,Comitán de Domínguez,Chiapas,7.464
+comitan,070190001,2025,2035,56.524,4.109,unet_articulo,Comitán de Domínguez,Chiapas,7.27
+ciudad_guzman,140230001,2020,2030,30.931,4.226,unet_articulo,Ciudad Guzmán,Jalisco,13.664
+ciudad_guzman,140230001,2025,2035,32.293,4.226,unet_articulo,Ciudad Guzmán,Jalisco,13.088
+lagos_de_moreno,140530001,2020,2030,41.332,3.802,unet_articulo,Lagos de Moreno,Jalisco,9.2
+lagos_de_moreno,140530001,2025,2035,42.032,3.802,unet_articulo,Lagos de Moreno,Jalisco,9.047
+tulancingo,130770001,2020,2030,69.327,3.97,unet_articulo,Tulancingo,Hidalgo,5.726
+tulancingo,130770001,2025,2035,70.308,3.97,unet_articulo,Tulancingo,Hidalgo,5.646
+tuxtepec,201840001,2020,2030,50.218,1.243,unet_articulo,San Juan Bautista Tuxtepec,Oaxaca,2.475
+tuxtepec,201840001,2025,2035,50.888,1.243,unet_articulo,San Juan Bautista Tuxtepec,Oaxaca,2.442
+apatzingan,160060001,2020,2030,34.003,2.416,unet_articulo,Apatzingán de la Constitución,Michoacán de Ocampo,7.104
+apatzingan,160060001,2025,2035,35.204,2.416,unet_articulo,Apatzingán de la Constitución,Michoacán de Ocampo,6.862
