@@ -20,7 +20,7 @@ matplotlib.use("Agg")
 from crec_urb import plots  # noqa: E402
 
 MONTHS = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
-MODELS = {"svm": "SVM", "xgboost": "XGBoost", "red": "Red neuronal", "unet": "U-Net"}
+MODELS = {"svm": "SVM", "xgboost": "XGBoost", "red": "MLP", "unet": "U-Net"}
 CATEGORIES = {
     "Topografía": ["elevacion", "pendiente", "orientacion"],
     "Uso de suelo": ["uso_suelo", "dist_construido", "dist_vias", "dist_ferrocarril", "dist_centro"],
@@ -61,6 +61,12 @@ def tt(text):
 def label(run):
     kind, variable_set = run.rsplit("_", 1)
     return f"{MODELS[kind]} ({tt(variable_set)})"
+
+
+def plain(run):
+    """The same name for the charts, without LaTeX."""
+    kind, _, variable_set = run.rpartition("_")
+    return f"{MODELS[kind]} ({variable_set})" if kind in MODELS else run.replace("_", " ").capitalize()
 
 
 def number(x, digits=0):
@@ -172,6 +178,9 @@ def main(names):
         ["Fuente", "Origen", "Archivos", "MB"], "Fuentes de información.", "fuentes", "P{8.6cm}P{3.4cm}cc"))
 
     add(r"\section{Resultados}")
+    add("Se compararon cuatro modelos: SVM (máquina de vectores de soporte), XGBoost (árboles de decisión), MLP (perceptrón "
+        "multicapa, una red neuronal de dos o tres capas ocultas) y U-Net (red neuronal convolucional). Los tres primeros "
+        "ven cada píxel por separado; la U-Net ve el mapa, de modo que también toma en cuenta lo que rodea a cada píxel.\n")
     held = "ciudades completas" if len(areas) >= data.MANY_AREAS else "bloques de 3\\,km"
     metrics = {m: json.loads((folder / m / "metricas.json").read_text(encoding="utf-8")) for m in models.index}
     repeated = [label(m) for m, r in metrics.items() if r.get("ajustes", 1) > 1]
@@ -198,7 +207,8 @@ def main(names):
         f"Superan claramente a esa regla: {', '.join(winners)}." if winners else "Ningún modelo la supera claramente.")
     add("Se destaca la comparación con la regla más simple, que ordena los píxeles solo por su distancia a lo "
         f"construido (figura \\ref{{fig:mejora}}). {verdict}\n")
-    save(plots.against_distance(ranking), "mejora")
+    size = (6.5, 0.32 * len(models) + 1)
+    save(plots.against_distance(ranking.rename(index=plain), plots.plt.subplots(figsize=size)[1]), "mejora")
     add(figure("mejora", "Mejora en PR-AUC frente a usar solo la distancia, con intervalos del 95\\%."))
     effect = pd.read_csv(folder / "efecto_densidad_cercana.csv")
     helped = effect[effect["inf"].gt(0)]["modelo"].map(MODELS).tolist()
@@ -220,6 +230,7 @@ def main(names):
 
     add(r"\section{Evaluando el mejor modelo}")
     scores = {best: plots.scores_of(name, best)["puntaje"].to_numpy(), "solo_distancia": -test["dist_construido"].to_numpy()}
+    scores = {plain(run): s for run, s in scores.items()}
     save(plots.precision_recall(y, scores, list(scores)), "curva_pr")
     predicted, real = ranking.loc[best, "crecen_predichos"], ranking.loc[best, "crecen_reales"]
     add(f"Con el umbral elegido en 2000--2010, el modelo marca {number(predicted)} píxeles como crecimiento, "

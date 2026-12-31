@@ -68,7 +68,7 @@ bash scripts/setup_linux.sh             # packages, GPU check and tests
 
 ## Models
 
-SVM (`svm`), XGBoost (`xgboost`), a 2-3 layer network (`red`) and a U-Net (`unet`), each with two variable sets:
+SVM (`svm`), XGBoost (`xgboost`), a multilayer perceptron (`red`, MLP in the report) and a U-Net (`unet`), each with two variable sets:
 `articulo` (the paper's) and `ampliado` (plus densities of the nearest inhabited AGEB).
 Tuning uses 2000-2010 and holds out whole cities (3 km blocks when there are fewer than ten areas).
 2010-2020 is only used for the final metrics.
